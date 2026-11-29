@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T10:59+09:00",
+ "updated": "2026-11-29T09:39+09:00",
  "places": [
   {
    "id": "1426597",
@@ -5448,20 +5448,6 @@
    "lat": 37.4923275354,
    "lng": 127.399835329,
    "title_ko": "칸트의마을"
-  },
-  {
-   "id": "3105245",
-   "title": "Midohyang",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "Goyang-si",
-   "addr": "8-4 Daesan-ro 223beon-gil, Ilsanseo-gu, Goyang-si, Gyeonggi-do",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/12/401612_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/12/401612_image3_1.jpg",
-   "lat": 37.6786094075,
-   "lng": 126.7534995025,
-   "title_ko": "미도향"
   },
   {
    "id": "3097572",
@@ -17696,20 +17682,6 @@
    "lat": 37.5597506476,
    "lng": 126.8308888242,
    "title_ko": "대가원 서울 본점"
-  },
-  {
-   "id": "2364040",
-   "title": "Daejanggeum",
-   "category": "food",
-   "region": "seoul",
-   "city": "Songpa-gu",
-   "addr": "300, Olympic-ro, Songpa-gu, Seoul",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.5136209882,
-   "lng": 127.1042832896,
-   "title_ko": "대장금"
   },
   {
    "id": "2946679",
