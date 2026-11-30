@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:39+09:00",
+ "updated": "2026-11-30T10:20+09:00",
  "places": [
   {
    "id": "1426597",
@@ -12569,11 +12569,11 @@
    "city": "Mapo-gu",
    "addr": "467 Maponaru-gil, Mapo-gu, Seoul",
    "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/23/2527123_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/23/2527123_image3_1.jpg",
-   "lat": 37.5523429609,
-   "lng": 126.8998872115,
-   "title_ko": "한강시민공원 망원지구 (망원한강공원)"
+   "img": "https://tong.visitkorea.or.kr/cms/resource/92/4123092_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/92/4123092_image3_1.jpg",
+   "lat": 37.5514,
+   "lng": 126.9005,
+   "title_ko": "망원한강공원"
   },
   {
    "id": "3451537",
@@ -17027,16 +17027,16 @@
   },
   {
    "id": "3074146",
-   "title": "Seoul Museum of Craft Art (SeMoCA)",
+   "title": "Seoul Museum of Craft Art",
    "category": "culture",
    "region": "seoul",
    "city": "Jongno-gu",
    "addr": "4 Yulgok-ro 3-gil, Jongno-gu, Seoul",
    "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.5759526217,
-   "lng": 126.983165605,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/32/4131732_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/32/4131732_image3_1.jpg",
+   "lat": 37.576611195,
+   "lng": 126.9832613391,
    "title_ko": "서울공예박물관"
   },
   {
@@ -19632,42 +19632,6 @@
    "homepage": ""
   },
   {
-   "id": "ko-3492276",
-   "title": "2026 Culture Day",
-   "category": "festival",
-   "region": "incheon",
-   "city": "Jemulpo-gu",
-   "addr": "",
-   "tel": "032-575-2526, 070-5001-0265",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/82/4055582_image2_1.png",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/82/4055582_image3_1.png",
-   "lat": 37.476334,
-   "lng": 126.632619,
-   "start": "20260401",
-   "end": "20261129",
-   "homepage": "https://www.instagram.com/sg_youngmic/",
-   "source": "kor",
-   "title_ko": "2026 문화가 있는 날"
-  },
-  {
-   "id": "3435521",
-   "title": "Gombaengi Teotta",
-   "category": "festival",
-   "region": "gyeonggi",
-   "city": "Anseong-si",
-   "addr": "경기도 안성시 보개면 남사당로 198-2 Anseong Namsadang Performance Site",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.0317771624,
-   "lng": 127.3100697966,
-   "title_ko": "곰뱅이텄다",
-   "start": "20260404",
-   "end": "20261129",
-   "overview": "",
-   "homepage": ""
-  },
-  {
    "id": "ko-4058556",
    "title": "場",
    "category": "festival",
@@ -19702,23 +19666,6 @@
    "homepage": "https://cwdsarangchae.kr",
    "source": "kor",
    "ko": true
-  },
-  {
-   "id": "ko-2987791",
-   "title": "2026 DMZ OPEN Festival",
-   "category": "festival",
-   "region": "gyeonggi",
-   "city": "Paju-si",
-   "addr": "",
-   "tel": "02-6288-9245",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/23/4116823_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/23/4116823_image3_1.jpg",
-   "lat": 37.8920134562,
-   "lng": 126.7447464059,
-   "start": "20261012",
-   "end": "20261129",
-   "homepage": "https://www.instagram.com/dmzopen_official/",
-   "source": "kor"
   },
   {
    "id": "ko-4127713",
@@ -19773,24 +19720,6 @@
    "end": "20270228",
    "overview": "The first-ever exhibition in Korea featuring the world-renowned architectural design firm BIG is being held at the Seoul Urban Architecture Exhibition Hall. Bjarke Ingels, founder of BIG, is renowned for an architectural style that is both unique and experimental while also taking into account the user’s purpose and experience. This exhibition, which offers a glimpse into his creativity, features exhibits and models centered around 10 architectural materials, including stone, earth, concrete, metal, and wood. Visitors can explore the past and present of architecture as presented by the world-r",
    "homepage": ""
-  },
-  {
-   "id": "ko-3545306",
-   "title": "포천펫스타",
-   "category": "festival",
-   "region": "gyeonggi",
-   "city": "Pocheon-si",
-   "addr": "",
-   "tel": "0502-1949-0514",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/07/4133507_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/07/4133507_image3_1.jpg",
-   "lat": 37.9234466507,
-   "lng": 127.236500949,
-   "start": "20261129",
-   "end": "20261129",
-   "homepage": "https://p-petstar.imweb.me/",
-   "source": "kor",
-   "ko": true
   },
   {
    "id": "3536904",
