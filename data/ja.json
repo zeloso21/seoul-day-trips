@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:20+09:00",
+ "updated": "2026-12-01T17:57+09:00",
  "places": [
   {
    "id": "4137320",
@@ -5799,6 +5799,20 @@
    "title_ko": "더 스파 하스타"
   },
   {
+   "id": "4180300",
+   "title": "スカイウェイトラベル",
+   "category": "attraction",
+   "region": "incheon",
+   "city": "ヨンジョン(永宗)区",
+   "addr": "インチョン広域市ヨンジョン区ヨンジョンデロ162ボンギル20、スターヒルズビル305号",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.492430467,
+   "lng": 126.4953942767,
+   "title_ko": "스카이웨이 트래블"
+  },
+  {
    "id": "3366088",
    "title": "ナウン病院",
    "category": "attraction",
@@ -6035,6 +6049,20 @@
    "lat": 37.4891252302,
    "lng": 126.5614608526,
    "title_ko": "리베리의원 영종도점"
+  },
+  {
+   "id": "4180207",
+   "title": "ルネクリニック",
+   "category": "attraction",
+   "region": "incheon",
+   "city": "ヨンジョン(永宗)区",
+   "addr": "インチョン広域市ヨンジョン区ハヌルジュンアンロ195ボンギル21、SDメディカル3階",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.4893933687,
+   "lng": 126.5619464147,
+   "title_ko": "르네의원"
   },
   {
    "id": "3365608",
@@ -9691,6 +9719,20 @@
    "title_ko": "더끌림산부인과의원"
   },
   {
+   "id": "4180252",
+   "title": "ザ・ハート内科医院",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "チョンノ(鐘路)区",
+   "addr": "ソウル特別市チョンノ区トンイルロ134、NH農協タワー2階",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5667350238,
+   "lng": 126.9663572001,
+   "title_ko": "더하트내과의원"
+  },
+  {
    "id": "3574540",
    "title": "ザ・リバー皮膚科医院",
    "category": "attraction",
@@ -11495,20 +11537,6 @@
    "lat": 37.5018444838,
    "lng": 127.0246533525,
    "title_ko": "리베리의원 강남점"
-  },
-  {
-   "id": "3364840",
-   "title": "リボム韓方病院",
-   "category": "attraction",
-   "region": "seoul",
-   "city": "江南区",
-   "addr": "ソウル特別市江南区ハクトンロ50ギル7、2~4階",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.51630841,
-   "lng": 127.0400862785,
-   "title_ko": "리봄한방병원"
   },
   {
    "id": "3364651",
@@ -17601,6 +17629,20 @@
    "title_ko": "황금콩밭"
   },
   {
+   "id": "4180085",
+   "title": "黒豚1931（可楽本店）",
+   "category": "food",
+   "region": "seoul",
+   "city": "ソンパ(松坡)区",
+   "addr": "ソウル特別市ソンパ区ソンパデロ30ギル41-26（カラク洞） 1階",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/67/4173967_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/67/4173967_image3_1.jpg",
+   "lat": 37.4971599847,
+   "lng": 127.1208574443,
+   "title_ko": "흑돈1931 가락본점"
+  },
+  {
    "id": "3102276",
    "title": "LoL PARK",
    "category": "leisure",
@@ -18001,24 +18043,6 @@
    "title_ko": "왕가의 산책"
   },
   {
-   "id": "3113653",
-   "title": "APAP作品ツアー（安養公共芸術プロジェクト）",
-   "category": "festival",
-   "region": "gyeonggi",
-   "city": "アニャン(安養)市マナン(万安)区",
-   "addr": "キョンギ道アニャン市マナン区イェスルゴンウォンロ180",
-   "tel": "+82-31-687-0548",
-   "img": "",
-   "thumb": "",
-   "lat": 37.41945269174406,
-   "lng": 126.92561681569023,
-   "title_ko": "APAP 작품투어（안양공공예술프로젝트）",
-   "start": "20260310",
-   "end": "20261130",
-   "overview": "道路沿いなどに公共芸術作品を設置し、都市全体を屋根のない美術館にしている「APAP作品ツアー」 。安養（アニャン）芸術公園と坪村（ピョンチョン）地域の美しい森と河川、都心公園と日常空間を歩きながら、2005年から始まったAPAPの1～7回までの公共芸術作品を作品解説者とともに鑑賞するツアープログラムです。安養の歴史と都市文化を反映した美術、彫刻、建築、デザイン、パフォーマンスなど多様な公共芸術作品のストーリーに接することができます。\n\nイベント内容\n[定期ツアー]\n安養芸術公園：安養芸術公園の美しい森と河川に沿って歩きながらAPAP公共芸術作品15～20点ほどを鑑賞するプログラム\n坪村：坪村地域の都市内公園や日常空間を歩きながらAPAP公共芸術作品10点ほどを鑑賞するプログラム\n\n[スペシャルツアー]\n夕方、ほのかにライトアップされた安養芸術公園の特別な風景を楽しみながら作品を鑑賞するプログラム",
-   "homepage": "https://www.apap.or.kr"
-  },
-  {
    "id": "ko-3488421",
    "title": "2026 国立劇場ソクソクドゥリフェスティバル",
    "category": "festival",
@@ -18253,6 +18277,24 @@
    "homepage": "http://stolantern.com"
   },
   {
+   "id": "ko-3352452",
+   "title": "코믹월드 WINTER 2026",
+   "category": "festival",
+   "region": "gyeonggi",
+   "city": "コヤン(高陽)市イルサンソ(一山西)区",
+   "addr": "",
+   "tel": "02-6010-9536",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image3_1.jpg",
+   "lat": 37.6689334781,
+   "lng": 126.7458028497,
+   "start": "20261212",
+   "end": "20261213",
+   "homepage": "https://comicw.co.kr/",
+   "source": "kor",
+   "ko": true
+  },
+  {
    "id": "ko-4115260",
    "title": "쿼드, 연극의 질문들：〈서안화차〉",
    "category": "festival",
@@ -18267,6 +18309,24 @@
    "start": "20261216",
    "end": "20261227",
    "homepage": "https://www.quad.or.kr/",
+   "source": "kor",
+   "ko": true
+  },
+  {
+   "id": "ko-4076709",
+   "title": "문구전 2026 겨울",
+   "category": "festival",
+   "region": "gyeonggi",
+   "city": "コヤン(高陽)市イルサンソ(一山西)区",
+   "addr": "",
+   "tel": "02-6010-9536",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image3_1.jpg",
+   "lat": 37.664695447,
+   "lng": 126.7420641818,
+   "start": "20261219",
+   "end": "20261220",
+   "homepage": "https://comicw.co.kr/",
    "source": "kor",
    "ko": true
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:20+09:00",
+ "updated": "2026-12-01T17:57+09:00",
  "places": [
   {
    "id": "1426597",
@@ -7439,6 +7439,20 @@
    "title_ko": "파라다이스시티 원더박스"
   },
   {
+   "id": "4180183",
+   "title": "RENE CLINIC",
+   "category": "attraction",
+   "region": "incheon",
+   "city": "Yeongjong-gu",
+   "addr": "3F, SD Medical Building, 21 Haneuljungang-ro 195beon-gil, Yeongjong-gu, Incheon",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.4893933687,
+   "lng": 126.5619464147,
+   "title_ko": "르네의원"
+  },
+  {
    "id": "3364907",
    "title": "Reberryclinic Yeongjongdo",
    "category": "attraction",
@@ -7563,6 +7577,20 @@
    "lat": 37.4467064386,
    "lng": 126.4729704834,
    "title_ko": "하늘정원"
+  },
+  {
+   "id": "4180299",
+   "title": "Skyway Travel",
+   "category": "attraction",
+   "region": "incheon",
+   "city": "Yeongjong-gu",
+   "addr": "Room 305, Starhills Building, 20 Yeongjong-daero 162beon-gil, Yeongjong-gu, Incheon",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.492430467,
+   "lng": 126.4953942767,
+   "title_ko": "스카이웨이 트래블"
   },
   {
    "id": "2629535",
@@ -13346,20 +13374,6 @@
    "title_ko": "리베리의원 명동점"
   },
   {
-   "id": "3364835",
-   "title": "Rebom Hospital",
-   "category": "attraction",
-   "region": "seoul",
-   "city": "Gangnam-gu",
-   "addr": "(2nd-4th Floors), 7 Hakdong-ro 50-gil, Gangnam-gu, Seoul",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.51630841,
-   "lng": 127.0400862785,
-   "title_ko": "리봄한방병원"
-  },
-  {
    "id": "669211",
    "title": "Riverside Spa Land",
    "category": "attraction",
@@ -14770,6 +14784,20 @@
    "lat": 37.5610049857,
    "lng": 126.9838790209,
    "title_ko": "더끌림산부인과의원"
+  },
+  {
+   "id": "4180233",
+   "title": "The Heart Clinic",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Jongno-gu",
+   "addr": "2F, NH Nonghyup Tower, 134 Tongil-ro, Jongno-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5667350238,
+   "lng": 126.9663572001,
+   "title_ko": "더하트내과의원"
   },
   {
    "id": "264132",
@@ -17922,6 +17950,20 @@
    "title_ko": "한강파라다이스"
   },
   {
+   "id": "4180756",
+   "title": "Heukdon 1931 Garak Main Branch",
+   "category": "food",
+   "region": "seoul",
+   "city": "Songpa-gu",
+   "addr": "41-26 Songpa-daero 30-gil, Songpa-gu, Seoul 1F",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/67/4173967_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/67/4173967_image3_1.jpg",
+   "lat": 37.4971599847,
+   "lng": 127.1208574443,
+   "title_ko": "흑돈1931 가락본점"
+  },
+  {
    "id": "3018843",
    "title": "Hwanggeum Kongbat",
    "category": "food",
@@ -19596,24 +19638,6 @@
    "title_ko": "왕가의 산책"
   },
   {
-   "id": "3113698",
-   "title": "APAP Artwork Tour",
-   "category": "festival",
-   "region": "gyeonggi",
-   "city": "Manan-gu, Anyang-si",
-   "addr": "180 Yesulgongwon-ro, Manan-gu, Anyang-si, Gyeonggi-do",
-   "tel": "Anyang Papillon: +82-31-687-0548",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/69/4054469_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/69/4054469_image3_1.jpg",
-   "lat": 37.41945269174406,
-   "lng": 126.92561681569023,
-   "title_ko": "APAP 작품투어 (안양공공예술프로젝트)",
-   "start": "20260310",
-   "end": "20261130",
-   "overview": "The Anyang Public Art Project (APAP) started in 2005 and has led to the creation of many beautiful works of art that decorate the city's public spaces. The Anyang Foundation for Culture & Arts has created a tour program to explore the wonderful works, starting from the earliest works in 2005 up until now.",
-   "homepage": ""
-  },
-  {
    "id": "4070501",
    "title": "Ssokssokdeul-i Festival",
    "category": "festival",
@@ -19884,6 +19908,24 @@
    "homepage": ""
   },
   {
+   "id": "ko-3352452",
+   "title": "코믹월드 WINTER 2026",
+   "category": "festival",
+   "region": "gyeonggi",
+   "city": "Ilsanseo-gu, Goyang-si",
+   "addr": "",
+   "tel": "02-6010-9536",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image3_1.jpg",
+   "lat": 37.6689334781,
+   "lng": 126.7458028497,
+   "start": "20261212",
+   "end": "20261213",
+   "homepage": "https://comicw.co.kr/",
+   "source": "kor",
+   "ko": true
+  },
+  {
    "id": "ko-4115260",
    "title": "쿼드, 연극의 질문들：〈서안화차〉",
    "category": "festival",
@@ -19898,6 +19940,24 @@
    "start": "20261216",
    "end": "20261227",
    "homepage": "https://www.quad.or.kr/",
+   "source": "kor",
+   "ko": true
+  },
+  {
+   "id": "ko-4076709",
+   "title": "문구전 2026 겨울",
+   "category": "festival",
+   "region": "gyeonggi",
+   "city": "Ilsanseo-gu, Goyang-si",
+   "addr": "",
+   "tel": "02-6010-9536",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image3_1.jpg",
+   "lat": 37.664695447,
+   "lng": 126.7420641818,
+   "start": "20261219",
+   "end": "20261220",
+   "homepage": "https://comicw.co.kr/",
    "source": "kor",
    "ko": true
   },
