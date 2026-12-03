@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:57+09:00",
+ "updated": "2026-12-04T05:10+09:00",
  "places": [
   {
    "id": "1426597",
@@ -882,6 +882,20 @@
    "lat": 37.7325844522,
    "lng": 126.7949235388,
    "title_ko": "퍼스트가든"
+  },
+  {
+   "id": "4182512",
+   "title": "Foreedom Co., Ltd.",
+   "category": "attraction",
+   "region": "gyeonggi",
+   "city": "Bundang-gu, Seongnam-si",
+   "addr": "Lobby Floor, 221 Pangyoyeok-ro, Seongnam-si, Gyeonggi-do",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.400729648,
+   "lng": 127.1090002236,
+   "title_ko": "㈜포리덤"
   },
   {
    "id": "3097525",
@@ -1854,13 +1868,13 @@
    "title": "Hwaseong Yongjusa Temple",
    "category": "attraction",
    "region": "gyeonggi",
-   "city": "Hwaseong-si",
+   "city": "Byeongjeom-gu, Hwaseong-si",
    "addr": "136 Yongju-ro, Hwaseong-si, Gyeonggi-do",
    "tel": "",
    "img": "https://tong.visitkorea.or.kr/cms/resource/93/4080993_image2_1.jpg",
    "thumb": "https://tong.visitkorea.or.kr/cms/resource/93/4080993_image3_1.jpg",
-   "lat": 37.2120849825,
-   "lng": 127.0050816667,
+   "lat": 37.2117795844,
+   "lng": 127.0056149891,
    "title_ko": "용주사(화성)"
   },
   {
@@ -2338,6 +2352,20 @@
    "lat": 37.3018381703,
    "lng": 127.0025679483,
    "title_ko": "만석거공원"
+  },
+  {
+   "id": "4182652",
+   "title": "MediKorea Consulting",
+   "category": "attraction",
+   "region": "gyeonggi",
+   "city": "Namyangju-si",
+   "addr": "Room 708, 7F, The Leaders Tower, 508-4 Gyeongchun-ro, Namyangju-si, Gyeonggi-do",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.6109338549,
+   "lng": 127.168811997,
+   "title_ko": "메디코리아컨설팅"
   },
   {
    "id": "3364727",
@@ -3221,6 +3249,20 @@
    "lat": 37.6522099307,
    "lng": 126.8954245778,
    "title_ko": "서울오늘치과의원"
+  },
+  {
+   "id": "4182634",
+   "title": "SeoulBeautyTalk",
+   "category": "attraction",
+   "region": "gyeonggi",
+   "city": "Anseong-si",
+   "addr": "Unit 204, 2F, Commercial Building, Sansuhwa Apartment Complex, 73 Beotkkot-gil, Gongdo-eup, Anseong-si, Gyeonggi-do",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.0021931238,
+   "lng": 127.1528824938,
+   "title_ko": "서울뷰티톡"
   },
   {
    "id": "264201",
@@ -5728,20 +5770,6 @@
    "lat": 37.2144840407,
    "lng": 127.5800953237,
    "title_ko": "여주본가"
-  },
-  {
-   "id": "274368",
-   "title": "Yeonpo Galbi",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "Suwon-si",
-   "addr": "56-1, Jeongjo-ro 906beon-gil, Paldal-gu, Suwon-si, Gyeonggi-do",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/92/1789992_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/92/1789992_image3_1.jpg",
-   "lat": 37.287495642,
-   "lng": 127.0168531635,
-   "title_ko": "연포갈비"
   },
   {
    "id": "3113070",
@@ -8405,20 +8433,6 @@
    "title_ko": "차덕분 영종도본점"
   },
   {
-   "id": "3422116",
-   "title": "Dontarae Gejang Jeongsik",
-   "category": "food",
-   "region": "incheon",
-   "city": "Bupyeong-gu",
-   "addr": "인천광역시 부평구 열우물로 59 (십정동)",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/35/2790235_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/35/2790235_image2_1.jpg",
-   "lat": 37.4730406988,
-   "lng": 126.6995962957,
-   "title_ko": "돈타래게장정식"
-  },
-  {
    "id": "4100963",
    "title": "Ganghwa Homie",
    "category": "food",
@@ -8825,6 +8839,20 @@
    "title_ko": "에이비성형외과"
   },
   {
+   "id": "4182568",
+   "title": "ABLY Plastic Surgery Clinic",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Gangnam-gu",
+   "addr": "3F, 562 Gangnam-daero, Gangnam-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.512172077,
+   "lng": 127.0212609077,
+   "title_ko": "에이블리성형외과"
+  },
+  {
    "id": "3544517",
    "title": "ARTEASPOON",
    "category": "attraction",
@@ -9229,6 +9257,20 @@
    "lat": 37.505916453,
    "lng": 127.0283134289,
    "title_ko": "(주)뷰츠고"
+  },
+  {
+   "id": "4184139",
+   "title": "Bello Clinic",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Gangnam-gu",
+   "addr": "7F–9F, S-Tower, 111 Dosan-daero, Gangnam-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5169615546,
+   "lng": 127.0206897903,
+   "title_ko": "벨로의원"
   },
   {
    "id": "4139260",
@@ -10029,6 +10071,20 @@
    "title_ko": "디엠성형외과"
   },
   {
+   "id": "4182238",
+   "title": "DOU-K",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Gangdong-gu",
+   "addr": "Room A25, 9F, 1037 Cheonho-daero, Gangdong-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5378379677,
+   "lng": 127.1273324853,
+   "title_ko": "두케이"
+  },
+  {
    "id": "3367406",
    "title": "DOWON TOUR",
    "category": "attraction",
@@ -10069,6 +10125,20 @@
    "lat": 37.5243502736,
    "lng": 127.0294032394,
    "title_ko": "두발로병원"
+  },
+  {
+   "id": "4183977",
+   "title": "DYPHI Inc.",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Songpa-gu",
+   "addr": "Room 509, Building A, 25 Beobwon-ro 11-gil, Songpa-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.484887596,
+   "lng": 127.1163222378,
+   "title_ko": "㈜디파이"
   },
   {
    "id": "264317",
@@ -10643,6 +10713,20 @@
    "lat": 37.4996128797,
    "lng": 127.0263546669,
    "title_ko": "강남레옹치과의원"
+  },
+  {
+   "id": "4184091",
+   "title": "Gangnam Seoul Bright Eye Clinic",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Gangnam-gu",
+   "addr": "18F, 390 Gangnam-daero, Gangnam-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.4978399532,
+   "lng": 127.0285788463,
+   "title_ko": "강남서울밝은안과의원"
   },
   {
    "id": "3364662",
@@ -12576,6 +12660,20 @@
    "title_ko": "매헌시민의 숲"
   },
   {
+   "id": "4183992",
+   "title": "Maison de M Clinic",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Seocho-gu",
+   "addr": "3F & 4F, 433 Gangnam-daero, Seocho-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5010373917,
+   "lng": 127.0256668361,
+   "title_ko": "메종드엠의원"
+  },
+  {
    "id": "2992439",
    "title": "Mangnidan Street",
    "category": "attraction",
@@ -12672,6 +12770,20 @@
    "lat": 37.4976825909,
    "lng": 127.0287433936,
    "title_ko": "주식회사 메디컬코리아서비스"
+  },
+  {
+   "id": "4184012",
+   "title": "Mediflower Healthcare Clinic",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Seocho-gu",
+   "addr": "3F–5F, 110 Seochojungang-ro, Seocho-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.4915904303,
+   "lng": 127.0145225846,
+   "title_ko": "메디플라워헬스케어의원"
   },
   {
    "id": "3366498",
@@ -14199,6 +14311,20 @@
    "title_ko": "서울 신림동 민속순대타운"
   },
   {
+   "id": "4182283",
+   "title": "Seoul Star Hospital",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Gangseo-gu",
+   "addr": "3F–9F, Seoul Star Hospital Building, 307 Gangseo-ro, Gangseo-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5532303968,
+   "lng": 126.8362275543,
+   "title_ko": "서울스타병원"
+  },
+  {
    "id": "3078769",
    "title": "Seoul Upcycling Plaza",
    "category": "attraction",
@@ -14390,8 +14516,8 @@
    "tel": "",
    "img": "",
    "thumb": "",
-   "lat": 37.5144943596,
-   "lng": 127.0194021015,
+   "lat": 37.5144406362,
+   "lng": 127.01938642,
    "title_ko": "순플러스성형외과의원"
   },
   {
@@ -14870,6 +14996,20 @@
    "title_ko": "톡스앤필의원 강남"
   },
   {
+   "id": "4183955",
+   "title": "Toxnfill Samseong Branch",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Gangnam-gu",
+   "addr": "3F, M Tower, 29 Teheran-ro 87-gil, Gangnam-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5095900007,
+   "lng": 127.0579906123,
+   "title_ko": "삼성톡스앤필의원"
+  },
+  {
    "id": "3467319",
    "title": "Trinity Women's Clinic",
    "category": "attraction",
@@ -15122,6 +15262,20 @@
    "title_ko": "우주연한의원"
   },
   {
+   "id": "4184045",
+   "title": "Wooridul Spine Hospital Seoul Gimpo Airport",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Gangseo-gu",
+   "addr": "70 Haneul-gil, Gangseo-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5619975959,
+   "lng": 126.7963648528,
+   "title_ko": "우리들병원 서울김포공항"
+  },
+  {
    "id": "264454",
    "title": "World Cup Park",
    "category": "attraction",
@@ -15134,20 +15288,6 @@
    "lat": 37.5635271606,
    "lng": 126.8984371353,
    "title_ko": "월드컵공원"
-  },
-  {
-   "id": "3562418",
-   "title": "YONSEI HEAL DENTAL CLINIC",
-   "category": "attraction",
-   "region": "seoul",
-   "city": "Gangseo-gu",
-   "addr": "1st–2nd Floor, Ujangsan Harrington Tower, 231 Gangseo-ro, Gangseo-gu, Seoul",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.546260659,
-   "lng": 126.835969737,
-   "title_ko": "연세힐치과의원"
   },
   {
    "id": "4139904",
@@ -15416,6 +15556,20 @@
    "title_ko": "연세굿데이치과의원 양재점"
   },
   {
+   "id": "3562418",
+   "title": "Yonsei Heal Dental Hospital",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Gangseo-gu",
+   "addr": "1st–2nd Floor, Ujangsan Harrington Tower, 231 Gangseo-ro, Gangseo-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.546260659,
+   "lng": 126.835969737,
+   "title_ko": "연세힐치과병원"
+  },
+  {
    "id": "3563108",
    "title": "Yonsei University Dental Hospital",
    "category": "attraction",
@@ -15428,6 +15582,20 @@
    "lat": 37.5603598026,
    "lng": 126.9384859539,
    "title_ko": "연세대학교 치과대학병원"
+  },
+  {
+   "id": "4184099",
+   "title": "Yonsei Yegam Dental Clinic",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Jung-gu",
+   "addr": "4F, Deokje Building, 70 Sejong-daero, Jung-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5623401049,
+   "lng": 126.9766445262,
+   "title_ko": "연세예감치과의원"
   },
   {
    "id": "264376",
@@ -15498,6 +15666,20 @@
    "lat": 37.5586163066,
    "lng": 126.8247435978,
    "title_ko": "유어스투어"
+  },
+  {
+   "id": "4184031",
+   "title": "dod Dermatology Cheongdam",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Gangnam-gu",
+   "addr": "423 Dosan-daero, Gangnam-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5239450916,
+   "lng": 127.0421900232,
+   "title_ko": "디오디피부과의원 청담"
   },
   {
    "id": "268104",
@@ -19746,6 +19928,24 @@
    "homepage": ""
   },
   {
+   "id": "ko-3439947",
+   "title": "강남아이즈 미디어 윈터페스타",
+   "category": "festival",
+   "region": "seoul",
+   "city": "Gangnam-gu",
+   "addr": "",
+   "tel": "02-552-1281",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image3_1.jpg",
+   "lat": 37.5088619974,
+   "lng": 127.0630730098,
+   "start": "20261203",
+   "end": "20261227",
+   "homepage": "https://gangnameyes.com/event/festival",
+   "source": "kor",
+   "ko": true
+  },
+  {
    "id": "3536904",
    "title": "Oh Slow Vintage Christmas Market",
    "category": "festival",
@@ -19796,6 +19996,24 @@
    "start": "20261205",
    "end": "20261205",
    "homepage": "https://hugrun.kr/",
+   "source": "kor",
+   "ko": true
+  },
+  {
+   "id": "ko-4185167",
+   "title": "2026 경기도교육청미래과학교육원 해피온데이",
+   "category": "festival",
+   "region": "gyeonggi",
+   "city": "Jangan-gu, Suwon-si",
+   "addr": "",
+   "tel": "032-561-7243",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image3_1.jpg",
+   "lat": 37.3087959869,
+   "lng": 127.0064085425,
+   "start": "20261205",
+   "end": "20261205",
+   "homepage": "https://www.gise.kr/",
    "source": "kor",
    "ko": true
   },
@@ -19854,22 +20072,22 @@
    "ko": true
   },
   {
-   "id": "4135897",
-   "title": "Seoul Light Gwanghwamun",
+   "id": "ko-4181939",
+   "title": "춤춤5：Together",
    "category": "festival",
    "region": "seoul",
-   "city": "Jongno-gu",
-   "addr": "1-68 Sejongno, Jongno-gu, Seoul",
-   "tel": "+82-2-2133-1936",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/04/3581704_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/04/3581704_image3_1.jpg",
-   "lat": 37.5716249337,
-   "lng": 126.9767679222,
-   "title_ko": "서울라이트 광화문",
+   "city": "Jung-gu",
+   "addr": "",
+   "tel": "02-6406-6009",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image3_1.jpg",
+   "lat": 37.55954227,
+   "lng": 126.9947387353,
    "start": "20261211",
-   "end": "20270103",
-   "overview": "Seoul Light Gwanghwamun is Seoul’s premier light festival, featuring a combination of media art with cultural and artistic content. Seoul is a city that transforms like a living organism, shaped by the movements and stories of countless people. Standing at its heart, Gwanghwamun Gate is a symbolic space where Seoul’s history and the lives of its citizens have intertwined over time; it is also the “birthplace of light,” where electricity first entered modern Korea and illuminated the city’s nights. That light did more than simply dispel the darkness; it transformed people’s daily lives and cult",
-   "homepage": ""
+   "end": "20261212",
+   "homepage": "",
+   "source": "kor",
+   "ko": true
   },
   {
    "id": "3043397",
@@ -19887,6 +20105,24 @@
    "start": "20261211",
    "end": "20270110",
    "overview": "Gwanghwamun Market takes place along with the Seoul Lantern Festival to support local small businesses and promote Seoul night tourism. The market features local store owners and businesses that exhibit and sell seasonal decor, handcrafted items, and winter snacks.",
+   "homepage": ""
+  },
+  {
+   "id": "4135897",
+   "title": "Seoul Light Gwanghwamun",
+   "category": "festival",
+   "region": "seoul",
+   "city": "Jongno-gu",
+   "addr": "B172 Sejong-daero, Jongno-gu, Seoul",
+   "tel": "+82-2-2133-1936",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5716228233,
+   "lng": 126.9767879926,
+   "title_ko": "서울라이트 광화문",
+   "start": "20261211",
+   "end": "20270110",
+   "overview": "Seoul Light Gwanghwamun is Seoul’s premier light festival, featuring a combination of media art with cultural and artistic content. The festival uses light to express the image of the past, present, future, and imagined time accumulated in Gwanghwamun Gate and Seoul sparkling and mingling on a single surface. A total of six works will be screened on the Gwanghwamun Gate Media Facade, in addition to light sculptures and photo zones installed in Gwanghwamun Square.",
    "homepage": ""
   },
   {
@@ -19958,6 +20194,42 @@
    "start": "20261219",
    "end": "20261220",
    "homepage": "https://comicw.co.kr/",
+   "source": "kor",
+   "ko": true
+  },
+  {
+   "id": "4076928",
+   "title": "Hangang River Festival",
+   "category": "festival",
+   "region": "seoul",
+   "city": "Yeongdeungpo-gu",
+   "addr": "8 Yeouido-dong, Yeongdeungpo-gu, Seoul Yeouido Hangang Park",
+   "tel": "+82-2-120",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image3_1.jpg",
+   "lat": 37.5263474738,
+   "lng": 126.9335954317,
+   "title_ko": "한강페스티벌",
+   "start": "20261219",
+   "end": "20261227",
+   "overview": "The Hangang River Festival offers cozy comfort to weary hearts and warm encouragement at the end of the year. Visitors can enjoy traditional patterns at the various riverside rest areas and enjoy traditional winter activities like kite-flying and sledding. Celebrate the holiday season with a visit to the Christmas market, winter-themed photo spots, or a yacht or cruise experience on the river. The Hangang River Festival aims to help all visitors cast away their hardships and take with only joyful and happy memories into the new year.",
+   "homepage": ""
+  },
+  {
+   "id": "ko-4185183",
+   "title": "2026 소공인 페스타",
+   "category": "festival",
+   "region": "seoul",
+   "city": "Gangnam-gu",
+   "addr": "",
+   "tel": "02-2231-3694",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image3_1.jpg",
+   "lat": 37.495678659,
+   "lng": 127.0719120293,
+   "start": "20261222",
+   "end": "20261223",
+   "homepage": "https://sogonginfesta.kr/",
    "source": "kor",
    "ko": true
   },

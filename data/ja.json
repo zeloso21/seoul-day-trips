@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:57+09:00",
+ "updated": "2026-12-04T05:10+09:00",
  "places": [
   {
    "id": "4137320",
@@ -142,6 +142,20 @@
    "title_ko": "주식회사 메디씨티"
   },
   {
+   "id": "4182669",
+   "title": "MediKorea Consulting",
+   "category": "attraction",
+   "region": "gyeonggi",
+   "city": "ナミャンジュ(南楊州)市",
+   "addr": "キョンギ道ナミャンジュ市キョンチュンロ508-4、ザ・リーダースタワー7階708号",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.6109338549,
+   "lng": 127.168811997,
+   "title_ko": "메디코리아컨설팅"
+  },
+  {
    "id": "1991019",
    "title": "NINE FOREST二和園",
    "category": "attraction",
@@ -154,6 +168,20 @@
    "lat": 37.8183042475,
    "lng": 127.5186756583,
    "title_ko": "나인포레스트 이화원"
+  },
+  {
+   "id": "4182640",
+   "title": "SeoulBeautyTalk",
+   "category": "attraction",
+   "region": "gyeonggi",
+   "city": "アンソン(安城)市",
+   "addr": "キョンギ道アンソン市コンド邑ポッコッギル73、団地商業棟2階204号（サンスファアパート）",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.0021931238,
+   "lng": 127.1528824938,
+   "title_ko": "서울뷰티톡"
   },
   {
    "id": "4083500",
@@ -1206,20 +1234,6 @@
    "title_ko": "원당종마목장（렛츠런팜 원당）"
   },
   {
-   "id": "3002127",
-   "title": "光敎湖水公園",
-   "category": "attraction",
-   "region": "gyeonggi",
-   "city": "水原市",
-   "addr": "キョンギ道スウォン市ヨントン区クァンギョホスロ165",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/07/3355207_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/07/3355207_image3_1.jpg",
-   "lat": 37.2750451718,
-   "lng": 127.065279673,
-   "title_ko": "광교호수공원"
-  },
-  {
    "id": "3488434",
    "title": "光教フライブルク展望台",
    "category": "attraction",
@@ -1246,6 +1260,20 @@
    "lat": 37.3294352295,
    "lng": 127.0169408703,
    "title_ko": "광교산"
+  },
+  {
+   "id": "3002127",
+   "title": "光教湖水公園",
+   "category": "attraction",
+   "region": "gyeonggi",
+   "city": "スウォン(水原)市ヨントン(霊通)区",
+   "addr": "キョンギ道スウォン市ヨントン区クァンギョホスロ165",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/60/3588560_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/60/3588560_image3_1.jpg",
+   "lat": 37.2832676649,
+   "lng": 127.0700567363,
+   "title_ko": "광교호수공원"
   },
   {
    "id": "2709828",
@@ -2422,6 +2450,20 @@
    "lat": 37.6643446378,
    "lng": 126.7667459162,
    "title_ko": "주식회사 비티메디"
+  },
+  {
+   "id": "4182515",
+   "title": "株式会社FOREEDOM",
+   "category": "attraction",
+   "region": "gyeonggi",
+   "city": "ソンナム(城南)市プンダン(盆唐)区",
+   "addr": "キョンギ道ソンナム市パンギョヨクロ221、ロビー階",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.400729648,
+   "lng": 127.1090002236,
+   "title_ko": "㈜포리덤"
   },
   {
    "id": "3441534",
@@ -6686,13 +6728,13 @@
    "title": "松島セントラルパーク",
    "category": "attraction",
    "region": "incheon",
-   "city": "延寿区",
+   "city": "ヨンス(延寿)区",
    "addr": "インチョン広域市ヨンス区コンベンシアデロ160",
    "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/34/2661934_image2_1.JPG",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/34/2661934_image2_1.JPG",
-   "lat": 37.3903993102,
-   "lng": 126.6435981392,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/19/3512919_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/19/3512919_image3_1.jpg",
+   "lat": 37.3929,
+   "lng": 126.6383,
    "title_ko": "송도 센트럴파크"
   },
   {
@@ -8502,6 +8544,34 @@
    "title_ko": "디엠성형외과"
   },
   {
+   "id": "4182239",
+   "title": "DOU-K",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "カンドン(江東)区",
+   "addr": "ソウル特別市カンドン区チョンホデロ1037、9階A25号",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5378379677,
+   "lng": 127.1273324853,
+   "title_ko": "두케이"
+  },
+  {
+   "id": "4183979",
+   "title": "DYPHI",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "ソンパ(松坡)区",
+   "addr": "ソウル特別市ソンパ区ポブォンロ11ギル25、A棟509号",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.484887596,
+   "lng": 127.1163222378,
+   "title_ko": "㈜디파이"
+  },
+  {
    "id": "3364762",
    "title": "Ebookers コリア",
    "category": "attraction",
@@ -8740,6 +8810,20 @@
    "title_ko": "엠에스안과의원"
   },
   {
+   "id": "4183993",
+   "title": "Maison de Mクリニック",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "ソチョ(瑞草)区",
+   "addr": "ソウル特別市ソチョ区カンナムデロ433、3・4階",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5010373917,
+   "lng": 127.0256668361,
+   "title_ko": "메종드엠의원"
+  },
+  {
    "id": "4137131",
    "title": "NAOLクリニック",
    "category": "attraction",
@@ -8961,6 +9045,20 @@
    "lat": 37.5123289178,
    "lng": 127.0976165811,
    "title_ko": "유앤아이의원 잠실점"
+  },
+  {
+   "id": "4184032",
+   "title": "dod皮膚科クリニック チョンダム",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "カンナム(江南)区",
+   "addr": "ソウル特別市カンナム区トサンデロ423",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5239450916,
+   "lng": 127.0421900232,
+   "title_ko": "디오디피부과의원 청담"
   },
   {
    "id": "3539559",
@@ -9199,6 +9297,34 @@
    "lat": 37.5190958845,
    "lng": 127.0495806689,
    "title_ko": "우리들병원"
+  },
+  {
+   "id": "4184047",
+   "title": "ウリドゥル病院ソウル金浦空港",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "カンソ(江西)区",
+   "addr": "ソウル特別市カンソ区ハヌルギル70",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5619975959,
+   "lng": 126.7963648528,
+   "title_ko": "우리들병원 서울김포공항"
+  },
+  {
+   "id": "4182575",
+   "title": "エイブリー美容外科医院",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "カンナム(江南)区",
+   "addr": "ソウル特別市カンナム区カンナムデロ562、3階",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.512172077,
+   "lng": 127.0212609077,
+   "title_ko": "에이블리성형외과"
   },
   {
    "id": "3366451",
@@ -9985,6 +10111,20 @@
    "title_ko": "서울크루즈"
   },
   {
+   "id": "4182290",
+   "title": "ソウルスター病院",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "カンソ(江西)区",
+   "addr": "ソウル特別市カンソ区カンソロ307、ソウルスター病院ビル3～9階",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5532303968,
+   "lng": 126.8362275543,
+   "title_ko": "서울스타병원"
+  },
+  {
    "id": "4025537",
    "title": "ソウルダル",
    "category": "attraction",
@@ -10559,6 +10699,20 @@
    "title_ko": "도원국제여행사"
   },
   {
+   "id": "4183957",
+   "title": "トックスエンフィル三成店",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "カンナム(江南)区",
+   "addr": "ソウル特別市カンナム区テヘランロ87ギル29、Mタワー3階",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5095900007,
+   "lng": 127.0579906123,
+   "title_ko": "삼성톡스앤필의원"
+  },
+  {
    "id": "3575409",
    "title": "トックスエンフィル江南本店",
    "category": "attraction",
@@ -11105,6 +11259,20 @@
    "title_ko": "베리굿성형외과의원"
   },
   {
+   "id": "4184141",
+   "title": "ベロ医院",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "カンナム(江南)区",
+   "addr": "ソウル特別市カンナム区トサンデロ111、S-タワー7～9階",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5169615546,
+   "lng": 127.0206897903,
+   "title_ko": "벨로의원"
+  },
+  {
    "id": "3539746",
    "title": "ホンデid美容クリニック",
    "category": "attraction",
@@ -11315,6 +11483,20 @@
    "title_ko": "메디팩트"
   },
   {
+   "id": "4184021",
+   "title": "メディフラワーヘルスケア医院",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "ソチョ(瑞草)区",
+   "addr": "ソウル特別市ソチョ区ソチョジュンアンロ110、3～5階",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.4915904303,
+   "lng": 127.0145225846,
+   "title_ko": "메디플라워헬스케어의원"
+  },
+  {
    "id": "3539706",
    "title": "モアンドブレス医院",
    "category": "attraction",
@@ -11399,6 +11581,20 @@
    "title_ko": "유스의원"
   },
   {
+   "id": "4184101",
+   "title": "ヨンセイェガム歯科",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "チュン(中)区",
+   "addr": "ソウル特別市チュン区セジョンデロ70、トクチェビル4階",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5623401049,
+   "lng": 126.9766445262,
+   "title_ko": "연세예감치과의원"
+  },
+  {
    "id": "3562416",
    "title": "ヨンセヒール歯科",
    "category": "attraction",
@@ -11410,7 +11606,7 @@
    "thumb": "",
    "lat": 37.546260659,
    "lng": 126.835969737,
-   "title_ko": "연세힐치과의원"
+   "title_ko": "연세힐치과병원"
   },
   {
    "id": "3467051",
@@ -12957,13 +13153,13 @@
    "title": "昌慶宮",
    "category": "attraction",
    "region": "seoul",
-   "city": "鐘路区",
+   "city": "チョンノ(鐘路)区",
    "addr": "ソウル特別市チョンノ区チャンギョングンロ185",
    "tel": "",
    "img": "https://tong.visitkorea.or.kr/cms/resource/02/2612502_image2_1.jpg",
    "thumb": "https://tong.visitkorea.or.kr/cms/resource/02/2612502_image3_1.jpg",
-   "lat": 37.5776782272,
-   "lng": 126.9938554166,
+   "lat": 37.5776236271,
+   "lng": 126.9938390772,
    "title_ko": "창경궁"
   },
   {
@@ -13636,6 +13832,20 @@
    "lat": 37.4927390451,
    "lng": 127.0468113333,
    "title_ko": "연세대학교 의과대학 강남세브란스병원"
+  },
+  {
+   "id": "4184093",
+   "title": "江南ソウルパルグン眼科医院",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "カンナム(江南)区",
+   "addr": "ソウル特別市カンナム区カンナムデロ390、18階",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.4978399532,
+   "lng": 127.0285788463,
+   "title_ko": "강남서울밝은안과의원"
   },
   {
    "id": "3364470",
@@ -18133,6 +18343,24 @@
    "ko": true
   },
   {
+   "id": "ko-3439947",
+   "title": "강남아이즈 미디어 윈터페스타",
+   "category": "festival",
+   "region": "seoul",
+   "city": "カンナム(江南)区",
+   "addr": "",
+   "tel": "02-552-1281",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image3_1.jpg",
+   "lat": 37.5088619974,
+   "lng": 127.0630730098,
+   "start": "20261203",
+   "end": "20261227",
+   "homepage": "https://gangnameyes.com/event/festival",
+   "source": "kor",
+   "ko": true
+  },
+  {
    "id": "ko-3522322",
    "title": "오슬로우 빈티지 크리스마스 마켓",
    "category": "festival",
@@ -18165,6 +18393,24 @@
    "start": "20261205",
    "end": "20261205",
    "homepage": "https://hugrun.kr/",
+   "source": "kor",
+   "ko": true
+  },
+  {
+   "id": "ko-4185167",
+   "title": "2026 경기도교육청미래과학교육원 해피온데이",
+   "category": "festival",
+   "region": "gyeonggi",
+   "city": "スウォン(水原)市チャンアン(長安)区",
+   "addr": "",
+   "tel": "032-561-7243",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image3_1.jpg",
+   "lat": 37.3087959869,
+   "lng": 127.0064085425,
+   "start": "20261205",
+   "end": "20261205",
+   "homepage": "https://www.gise.kr/",
    "source": "kor",
    "ko": true
   },
@@ -18219,6 +18465,24 @@
    "start": "20261207",
    "end": "20261208",
    "homepage": "https://www.moveseoul.kr/",
+   "source": "kor",
+   "ko": true
+  },
+  {
+   "id": "ko-4181939",
+   "title": "춤춤5：Together",
+   "category": "festival",
+   "region": "seoul",
+   "city": "チュン(中)区",
+   "addr": "",
+   "tel": "02-6406-6009",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image3_1.jpg",
+   "lat": 37.55954227,
+   "lng": 126.9947387353,
+   "start": "20261211",
+   "end": "20261212",
+   "homepage": "",
    "source": "kor",
    "ko": true
   },
@@ -18327,6 +18591,42 @@
    "start": "20261219",
    "end": "20261220",
    "homepage": "https://comicw.co.kr/",
+   "source": "kor",
+   "ko": true
+  },
+  {
+   "id": "ko-2828431",
+   "title": "한강페스티벌",
+   "category": "festival",
+   "region": "seoul",
+   "city": "ヨンドゥンポ(永登浦)区",
+   "addr": "",
+   "tel": "02-120",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image3_1.jpg",
+   "lat": 37.5263474738,
+   "lng": 126.9335954317,
+   "start": "20261219",
+   "end": "20261227",
+   "homepage": "https://www.seoul.go.kr/festa/hangang/y2026",
+   "source": "kor",
+   "ko": true
+  },
+  {
+   "id": "ko-4185183",
+   "title": "2026 소공인 페스타",
+   "category": "festival",
+   "region": "seoul",
+   "city": "カンナム(江南)区",
+   "addr": "",
+   "tel": "02-2231-3694",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image3_1.jpg",
+   "lat": 37.495678659,
+   "lng": 127.0719120293,
+   "start": "20261222",
+   "end": "20261223",
+   "homepage": "https://sogonginfesta.kr/",
    "source": "kor",
    "ko": true
   },
