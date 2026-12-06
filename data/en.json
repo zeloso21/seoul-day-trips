@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:10+09:00",
+ "updated": "2026-12-06T09:58+09:00",
  "places": [
   {
    "id": "1426597",
@@ -5560,20 +5560,6 @@
    "lat": 37.6371289998,
    "lng": 127.380919072,
    "title_ko": "내추럴가든529"
-  },
-  {
-   "id": "3033260",
-   "title": "Odeng Sikdang Uijeongbu Main Branch",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "Uijeongbu-si",
-   "addr": "7, Hoguk-ro 1309beon-gil, Uijeongbu-si, Gyeonggi-do",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/03/1210303_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/03/1210303_image3_1.jpg",
-   "lat": 37.7441570856,
-   "lng": 127.0495289269,
-   "title_ko": "오뎅식당"
   },
   {
    "id": "3426385",
@@ -19980,60 +19966,6 @@
    "end": "20270314",
    "overview": "Held at the Garden of Morning Calm, the Lighting Festival was the first light festival in Korea to combine the natural surroundings with lights, covering 330 thousand square meters. Held from December to March, the environmental-friendly LED lights shine throughout the garden.",
    "homepage": ""
-  },
-  {
-   "id": "ko-4108260",
-   "title": "2026 HUG RUN 허그런",
-   "category": "festival",
-   "region": "seoul",
-   "city": "Mapo-gu",
-   "addr": "",
-   "tel": "02-332-3997",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/70/4109170_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/70/4109170_image3_1.jpg",
-   "lat": 37.5659052367,
-   "lng": 126.8964648544,
-   "start": "20261205",
-   "end": "20261205",
-   "homepage": "https://hugrun.kr/",
-   "source": "kor",
-   "ko": true
-  },
-  {
-   "id": "ko-4185167",
-   "title": "2026 경기도교육청미래과학교육원 해피온데이",
-   "category": "festival",
-   "region": "gyeonggi",
-   "city": "Jangan-gu, Suwon-si",
-   "addr": "",
-   "tel": "032-561-7243",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image3_1.jpg",
-   "lat": 37.3087959869,
-   "lng": 127.0064085425,
-   "start": "20261205",
-   "end": "20261205",
-   "homepage": "https://www.gise.kr/",
-   "source": "kor",
-   "ko": true
-  },
-  {
-   "id": "ko-4144190",
-   "title": "2026 인천공항 온-아트 페스티벌",
-   "category": "festival",
-   "region": "incheon",
-   "city": "Yeongjong-gu",
-   "addr": "",
-   "tel": "02-2138-0094",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/92/4144192_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/92/4144192_image3_1.jpg",
-   "lat": 37.4476713343,
-   "lng": 126.4521719249,
-   "start": "20261205",
-   "end": "20261205",
-   "homepage": "https://www.instagram.com/onartschoolofficial/",
-   "source": "kor",
-   "ko": true
   },
   {
    "id": "1876890",

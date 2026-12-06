@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:47+09:00",
+ "updated": "2026-12-06T09:58+09:00",
  "places": [
   {
    "id": "4137320",
@@ -4875,20 +4875,6 @@
    "title_ko": "우물집 부천"
   },
   {
-   "id": "3033261",
-   "title": "オデン食堂・ウィジョンブ(議政府)本店",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "議政府市",
-   "addr": "キョンギ道ウィジョンブ市ホグクロ1309ボンギル7",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/03/1210303_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/03/1210303_image3_1.jpg",
-   "lat": 37.7441570856,
-   "lng": 127.0495289269,
-   "title_ko": "오뎅식당"
-  },
-  {
    "id": "3407607",
    "title": "カフェ・モアザンコーヒー",
    "category": "food",
@@ -4973,20 +4959,6 @@
    "title_ko": "정통부대고기"
   },
   {
-   "id": "954037",
-   "title": "ポンスウォン(本水原)カルビ",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "水原市",
-   "addr": "京畿道 水原市 八達区 中部大路223番キル41",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/12/1022312_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/12/1022312_image3_1.jpg",
-   "lat": 37.2779138428,
-   "lng": 127.0406068312,
-   "title_ko": "본수원갈비"
-  },
-  {
    "id": "3413765",
    "title": "モンテッド",
    "category": "food",
@@ -4999,20 +4971,6 @@
    "lat": 37.2848181165,
    "lng": 127.0136313088,
    "title_ko": "몽테드"
-  },
-  {
-   "id": "1552607",
-   "title": "ヨンポカルビ",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "水原市",
-   "addr": "京畿道 水原市 八達区 正祖路906番キル 56-1",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/92/1789992_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/92/1789992_image3_1.jpg",
-   "lat": 37.2874873093,
-   "lng": 127.0168309436,
-   "title_ko": "연포갈비"
   },
   {
    "id": "3407679",
@@ -7814,20 +7772,6 @@
    "lat": 37.478778992,
    "lng": 126.6205588662,
    "title_ko": "돌고래피자"
-  },
-  {
-   "id": "3438248",
-   "title": "トンタレケジャン定食",
-   "category": "food",
-   "region": "incheon",
-   "city": "富平区",
-   "addr": "인천광역시 부평구 열우물로 59 (십정동)",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/35/2790235_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/35/2790235_image3_1.jpg",
-   "lat": 37.4730406988,
-   "lng": 126.6995962957,
-   "title_ko": "돈타래게장정식"
   },
   {
    "id": "3438352",
@@ -18375,60 +18319,6 @@
    "start": "20261204",
    "end": "20261220",
    "homepage": "https://ohslowmarket.com/",
-   "source": "kor",
-   "ko": true
-  },
-  {
-   "id": "ko-4108260",
-   "title": "2026 HUG RUN 허그런",
-   "category": "festival",
-   "region": "seoul",
-   "city": "マポ(麻浦)区",
-   "addr": "",
-   "tel": "02-332-3997",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/70/4109170_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/70/4109170_image3_1.jpg",
-   "lat": 37.5659052367,
-   "lng": 126.8964648544,
-   "start": "20261205",
-   "end": "20261205",
-   "homepage": "https://hugrun.kr/",
-   "source": "kor",
-   "ko": true
-  },
-  {
-   "id": "ko-4185167",
-   "title": "2026 경기도교육청미래과학교육원 해피온데이",
-   "category": "festival",
-   "region": "gyeonggi",
-   "city": "スウォン(水原)市チャンアン(長安)区",
-   "addr": "",
-   "tel": "032-561-7243",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image3_1.jpg",
-   "lat": 37.3087959869,
-   "lng": 127.0064085425,
-   "start": "20261205",
-   "end": "20261205",
-   "homepage": "https://www.gise.kr/",
-   "source": "kor",
-   "ko": true
-  },
-  {
-   "id": "ko-4144190",
-   "title": "2026 인천공항 온-아트 페스티벌",
-   "category": "festival",
-   "region": "incheon",
-   "city": "ヨンジョン(永宗)区",
-   "addr": "",
-   "tel": "02-2138-0094",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/92/4144192_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/92/4144192_image3_1.jpg",
-   "lat": 37.4476713343,
-   "lng": 126.4521719249,
-   "start": "20261205",
-   "end": "20261205",
-   "homepage": "https://www.instagram.com/onartschoolofficial/",
    "source": "kor",
    "ko": true
   },
