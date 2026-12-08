@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:12+09:00",
+ "updated": "2026-12-08T15:26+09:00",
  "places": [
   {
    "id": "1426597",
@@ -5898,6 +5898,20 @@
    "title_ko": "광명시민체육관"
   },
   {
+   "id": "4188709",
+   "title": "Haneulbada Fishing Area",
+   "category": "leisure",
+   "region": "gyeonggi",
+   "city": "Danwon-gu, Ansan-si",
+   "addr": "99 Jageunsangjaemi-gil, Daebudong-dong, Danwon-gu, Ansan-si, Gyeonggi-do",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/82/4067482_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/82/4067482_image3_1.jpg",
+   "lat": 37.2319985557,
+   "lng": 126.6074342376,
+   "title_ko": "하늘바다낚시터"
+  },
+  {
    "id": "3505715",
    "title": "Highkey Water Leisure",
    "category": "leisure",
@@ -5938,6 +5952,20 @@
    "lat": 37.8199454059,
    "lng": 127.5206861898,
    "title_ko": "자라섬오토캠핑장"
+  },
+  {
+   "id": "4188716",
+   "title": "Jeonwonilgi Village Campground",
+   "category": "leisure",
+   "region": "gyeonggi",
+   "city": "Yangju-si",
+   "addr": "227-15 Iryeong-ro 327beon-gil, Jangheung-myeon, Yangju-si, Gyeonggi-do",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/48/2730548_image2_1.JPG",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/48/2730548_image3_1.JPG",
+   "lat": 37.6727696662,
+   "lng": 126.9098538089,
+   "title_ko": "전원일기마을캠핑장"
   },
   {
    "id": "266904",
@@ -6164,6 +6192,20 @@
    "title_ko": "수원월드컵경기장"
   },
   {
+   "id": "4188722",
+   "title": "Tancheon Sports Complex Ice Rink",
+   "category": "leisure",
+   "region": "gyeonggi",
+   "city": "Bundang-gu, Seongnam-si",
+   "addr": "215 Tancheon-ro, Yatap-dong, Bundang-gu, Seongnam-si, Gyeonggi-do",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/42/3490542_image2_1.jpeg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/42/3490542_image3_1.jpeg",
+   "lat": 37.409982,
+   "lng": 127.119495,
+   "title_ko": "탄천종합운동장 빙상장"
+  },
+  {
    "id": "3107060",
    "title": "Ttakttaguri Youth Center",
    "category": "leisure",
@@ -6220,6 +6262,20 @@
    "title_ko": "양평패러글라이딩파크"
   },
   {
+   "id": "4188710",
+   "title": "Yeoncheon Imjingang River",
+   "category": "leisure",
+   "region": "gyeonggi",
+   "city": "Yeoncheon-gun",
+   "addr": "Wangnim-ri, Gunnam-myeon, Yeoncheon-gun, Gyeonggi-do",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/24/3534124_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/24/3534124_image3_1.jpg",
+   "lat": 38.0058263764,
+   "lng": 127.009481869,
+   "title_ko": "임진강(연천)"
+  },
+  {
    "id": "3097290",
    "title": "Yongdam Fishing Area",
    "category": "leisure",
@@ -6232,6 +6288,20 @@
    "lat": 37.1918396853,
    "lng": 127.3064184973,
    "title_ko": "용담낚시터"
+  },
+  {
+   "id": "4188712",
+   "title": "Yongin Youth Training Center All-Season Sledding Slope",
+   "category": "leisure",
+   "region": "gyeonggi",
+   "city": "Cheoin-gu, Yongin-si",
+   "addr": "50 Jugyang-daero 2071beon-gil, Yangji-eup, Cheoin-gu, Yongin-si, Gyeonggi-do",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/91/3501591_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/91/3501591_image3_1.jpg",
+   "lat": 37.2146703171,
+   "lng": 127.3136119311,
+   "title_ko": "용인시청소년수련원 사계절썰매장"
   },
   {
    "id": "3366125",
@@ -8601,6 +8671,20 @@
    "title_ko": "예전"
   },
   {
+   "id": "4188726",
+   "title": "Ganghwado Island Hwangcheong Fishing Area",
+   "category": "leisure",
+   "region": "incheon",
+   "city": "Ganghwa-gun",
+   "addr": "82 Hwangcheongpogu-ro 443beon-gil, Naega-myeon, Ganghwa-gun, Incheon",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/76/3042376_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/76/3042376_image3_1.jpg",
+   "lat": 37.7141385185,
+   "lng": 126.3646919484,
+   "title_ko": "강화도 황청낚시터"
+  },
+  {
    "id": "3099842",
    "title": "Gyeyangsan Mountain Trail",
    "category": "leisure",
@@ -8977,6 +9061,20 @@
    "lat": 37.526822302,
    "lng": 127.03888058,
    "title_ko": "압구정 로데오거리"
+  },
+  {
+   "id": "4188450",
+   "title": "Appenzeller Hall of Yonsei University",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Seodaemun-gu",
+   "addr": "50 Yonsei-ro, Seodaemun-gu, Seoul",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/07/4123107_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/07/4123107_image3_1.jpg",
+   "lat": 37.5659,
+   "lng": 126.939,
+   "title_ko": "서울 연세대학교 아펜젤러관"
   },
   {
    "id": "1348713",
@@ -10309,6 +10407,20 @@
    "title_ko": "독립문"
   },
   {
+   "id": "4188465",
+   "title": "Dongnipgwan Hall",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Seodaemun-gu",
+   "addr": "251 Tongil-ro, Hyeonjeo-dong, Seodaemun-gu, Seoul",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/28/2413928_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/28/2413928_image3_1.jpg",
+   "lat": 37.5746183894,
+   "lng": 126.9573284067,
+   "title_ko": "독립관"
+  },
+  {
    "id": "264444",
    "title": "Dosan Park",
    "category": "attraction",
@@ -11427,6 +11539,20 @@
    "lat": 37.5106549012,
    "lng": 126.9627629237,
    "title_ko": "효사정"
+  },
+  {
+   "id": "4188487",
+   "title": "Hyundai Wonseo Park",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Jongno-gu",
+   "addr": "19 Changdeokgung-gil, Jongno-gu, Seoul (Wonseo-dong)",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/09/3540909_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/09/3540909_image3_1.jpg",
+   "lat": 37.5782322346,
+   "lng": 126.9885587042,
+   "title_ko": "현대원서공원"
   },
   {
    "id": "3441496",
@@ -14618,6 +14744,20 @@
    "title_ko": "스텐리"
   },
   {
+   "id": "4188453",
+   "title": "Stimson Hall of Yonsei University",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Seodaemun-gu",
+   "addr": "50 Yonsei-ro, Sinchon-dong, Seodaemun-gu, Seoul",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/00/4123100_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/00/4123100_image3_1.jpg",
+   "lat": 37.5660945924,
+   "lng": 126.9382483586,
+   "title_ko": "서울 연세대학교 스팀슨관"
+  },
+  {
    "id": "3539762",
    "title": "Style82 Co., Ltd.",
    "category": "attraction",
@@ -14812,6 +14952,20 @@
    "lat": 37.5710048892,
    "lng": 126.9882842526,
    "title_ko": "탑골공원"
+  },
+  {
+   "id": "4188471",
+   "title": "Tapgol Park Octagonal Pavilion",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Jongno-gu",
+   "addr": "99 Jong-ro, Jongno 2-ga, Jongno-gu, Seoul",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/19/3414019_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/19/3414019_image3_1.jpg",
+   "lat": 37.5713,
+   "lng": 126.9883,
+   "title_ko": "탑골공원 팔각정"
   },
   {
    "id": "1729904",
@@ -15050,6 +15204,20 @@
    "lat": 37.6034938615,
    "lng": 127.0582181667,
    "title_ko": "서울 의릉(경종, 선의왕후) [유네스코 세계문화유산]"
+  },
+  {
+   "id": "4188456",
+   "title": "Underwood Hall of Yonsei University",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Seodaemun-gu",
+   "addr": "50 Yonsei-ro, Seodaemun-gu, Seoul",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/11/4123111_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/11/4123111_image3_1.jpg",
+   "lat": 37.5664,
+   "lng": 126.9389,
+   "title_ko": "서울 연세대학교 언더우드관"
   },
   {
    "id": "264223",
@@ -19378,6 +19546,20 @@
    "title_ko": "[북한산 둘레길] 1 소나무숲길"
   },
   {
+   "id": "4188731",
+   "title": "Bukhansan Jarakgil Trail",
+   "category": "leisure",
+   "region": "seoul",
+   "city": "Seodaemun-gu",
+   "addr": "Hongeun-dong, Seodaemun-gu, Seoul",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/43/2405143_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/43/2405143_image3_1.jpg",
+   "lat": 37.594747,
+   "lng": 126.942914,
+   "title_ko": "북한산 자락길"
+  },
+  {
    "id": "4135802",
    "title": "Gangnam Live-Ammo Shooting Range",
    "category": "leisure",
@@ -19558,6 +19740,48 @@
    "lat": 37.5123289178,
    "lng": 127.0976165811,
    "title_ko": "롯데월드 아이스링크"
+  },
+  {
+   "id": "4188725",
+   "title": "Mokdong Shooting Range",
+   "category": "leisure",
+   "region": "seoul",
+   "city": "Yangcheon-gu",
+   "addr": "939 Anyangcheon-ro, Yangcheon-gu, Seoul",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/10/4065910_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/10/4065910_image3_1.jpg",
+   "lat": 37.530834,
+   "lng": 126.879928,
+   "title_ko": "목동사격장"
+  },
+  {
+   "id": "4188720",
+   "title": "Myeong-dong Shooting Range",
+   "category": "leisure",
+   "region": "seoul",
+   "city": "Jung-gu",
+   "addr": "27 Myeongdong 8ga-gil, Chungmuro 2-ga, Jung-gu, Seoul 3F",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/08/4127708_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/08/4127708_image3_1.jpg",
+   "lat": 37.5618458471,
+   "lng": 126.9865262227,
+   "title_ko": "명동사격장"
+  },
+  {
+   "id": "4188713",
+   "title": "Nanji Campground",
+   "category": "leisure",
+   "region": "seoul",
+   "city": "Mapo-gu",
+   "addr": "28 Hangangnanji-ro, Mapo-gu, Seoul",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/80/4103680_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/80/4103680_image3_1.jpg",
+   "lat": 37.5701840464,
+   "lng": 126.872592543,
+   "title_ko": "난지캠핑장"
   },
   {
    "id": "1989051",

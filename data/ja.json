@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:12+09:00",
+ "updated": "2026-12-08T15:26+09:00",
  "places": [
   {
    "id": "4137320",
@@ -2284,6 +2284,20 @@
    "title_ko": "월문온천 휴양지"
   },
   {
+   "id": "4188442",
+   "title": "望京庵",
+   "category": "attraction",
+   "region": "gyeonggi",
+   "city": "ソンナム(城南)市スジョン(寿井)区",
+   "addr": "キョンギ道ソンナム市スジョン区テピョンロ55ボンギル72（ポクチョン洞）",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/84/3541784_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/84/3541784_image3_1.jpg",
+   "lat": 37.4535575711,
+   "lng": 127.1366632777,
+   "title_ko": "망경암"
+  },
+  {
    "id": "3110874",
    "title": "朝宗川渓谷",
    "category": "attraction",
@@ -4273,6 +4287,20 @@
    "title_ko": "분원백자자료관"
   },
   {
+   "id": "4188346",
+   "title": "国立女性史展示館",
+   "category": "culture",
+   "region": "gyeonggi",
+   "city": "コヤン(高陽)市トギャン(徳陽)区",
+   "addr": "キョンギ道コヤン市トギャン区ファジュンロ104ボンギル50（ファジョン洞）",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/01/3527701_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/01/3527701_image3_1.jpg",
+   "lat": 37.6358155381,
+   "lng": 126.8340355213,
+   "title_ko": "국립여성사전시관"
+  },
+  {
    "id": "1190089",
    "title": "国立果川科学館",
    "category": "culture",
@@ -4369,6 +4397,20 @@
    "lat": 37.5029084162,
    "lng": 126.7979448268,
    "title_ko": "부천활박물관"
+  },
+  {
+   "id": "4188355",
+   "title": "徳浦鎮教育博物館",
+   "category": "culture",
+   "region": "gyeonggi",
+   "city": "キンポ(金浦)市",
+   "addr": "キョンギ道キムポ市テゴッ面トクポジンロ103ボンギル90",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/91/4115791_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/91/4115791_image3_1.jpg",
+   "lat": 37.650652759,
+   "lng": 126.53872343,
+   "title_ko": "덕포진교육박물관"
   },
   {
    "id": "3395204",
@@ -4483,6 +4525,20 @@
    "title_ko": "수원화성박물관"
   },
   {
+   "id": "4188367",
+   "title": "永殷美術館",
+   "category": "culture",
+   "region": "gyeonggi",
+   "city": "クァンジュ(広州)市",
+   "addr": "キョンギ道クァンジュ市チョンソクロ300 （サンニョン洞）",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/77/4098677_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/77/4098677_image3_1.jpg",
+   "lat": 37.4134902778,
+   "lng": 127.2687086784,
+   "title_ko": "영은미술관"
+  },
+  {
    "id": "282279",
    "title": "湖岩美術館",
    "category": "culture",
@@ -4579,6 +4635,20 @@
    "lat": 37.452615593,
    "lng": 127.0283252597,
    "title_ko": "추사박물관（과천）"
+  },
+  {
+   "id": "4188425",
+   "title": "茶道博物館",
+   "category": "culture",
+   "region": "gyeonggi",
+   "city": "キンポ(金浦)市",
+   "addr": "キョンギ道キムポ市ウォルゴッ面エギボンロ275ボンギル187-49",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/67/3335767_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/67/3335767_image3_1.jpg",
+   "lat": 37.7375334726,
+   "lng": 126.5744441124,
+   "title_ko": "다도박물관"
   },
   {
    "id": "3408478",
@@ -5309,6 +5379,20 @@
    "title_ko": "자라섬캠핑장"
   },
   {
+   "id": "4188600",
+   "title": "テソン水上レジャー",
+   "category": "leisure",
+   "region": "gyeonggi",
+   "city": "カピョン(加平)郡",
+   "addr": "キョンギ道カピョン郡チョンピョン面テソンガンビョンギル14",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.6814507012,
+   "lng": 127.3794278261,
+   "title_ko": "대성수상레저"
+  },
+  {
    "id": "3495791",
    "title": "ハイキー水上レジャー",
    "category": "leisure",
@@ -5391,6 +5475,20 @@
    "lat": 37.1918396853,
    "lng": 127.3064184973,
    "title_ko": "용담낚시터"
+  },
+  {
+   "id": "4188655",
+   "title": "リバーランド",
+   "category": "leisure",
+   "region": "gyeonggi",
+   "city": "カピョン(加平)郡",
+   "addr": "キョンギ道カピョン郡ソラク面ユミョンロ2320",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/42/3548042_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/42/3548042_image3_1.jpg",
+   "lat": 37.708169363,
+   "lng": 127.4489957575,
+   "title_ko": "리버랜드"
   },
   {
    "id": "2044166",
@@ -5505,6 +5603,20 @@
    "title_ko": "양평패러글라이딩파크"
   },
   {
+   "id": "4188723",
+   "title": "炭川総合運動場アイスリンク",
+   "category": "leisure",
+   "region": "gyeonggi",
+   "city": "ソンナム(城南)市プンダン(盆唐)区",
+   "addr": "キョンギ道ソンナム市プンダン区タンチョンロ215（ヤタプ洞）",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/42/3490542_image2_1.jpeg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/42/3490542_image3_1.jpeg",
+   "lat": 37.409982,
+   "lng": 127.119495,
+   "title_ko": "탄천종합운동장 빙상장"
+  },
+  {
    "id": "3496187",
    "title": "田園日記村キャンプ場",
    "category": "leisure",
@@ -5545,6 +5657,20 @@
    "lat": 37.3108778568,
    "lng": 126.9502807778,
    "title_ko": "의왕레일파크"
+  },
+  {
+   "id": "4188711",
+   "title": "臨津江（漣川）",
+   "category": "leisure",
+   "region": "gyeonggi",
+   "city": "ヨンチョン(漣川)郡",
+   "addr": "キョンギ道ヨンチョン郡クンナム面ワンニム里",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/24/3534124_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/24/3534124_image3_1.jpg",
+   "lat": 38.0058263764,
+   "lng": 127.009481869,
+   "title_ko": "임진강（연천）"
   },
   {
    "id": "2434322",
@@ -7606,6 +7732,20 @@
    "title_ko": "대불호텔전시관"
   },
   {
+   "id": "4188416",
+   "title": "松岩美術館",
+   "category": "culture",
+   "region": "incheon",
+   "city": "ミチュホル(弥鄒忽)区",
+   "addr": "インチョン広域市ミチュホル区ピリュデロ55ボンギル68（ハギク洞）",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/72/3490572_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/72/3490572_image3_1.jpg",
+   "lat": 37.4345621705,
+   "lng": 126.641217755,
+   "title_ko": "송암미술관"
+  },
+  {
    "id": "1008213",
    "title": "松島コンベンシア",
    "category": "culture",
@@ -8024,6 +8164,20 @@
    "lat": 37.4885061796,
    "lng": 126.5768542882,
    "title_ko": "영종씨사이드 레일바이크"
+  },
+  {
+   "id": "4188727",
+   "title": "江華島ファンチョン釣り場",
+   "category": "leisure",
+   "region": "incheon",
+   "city": "カンファ(江華)郡",
+   "addr": "インチョン広域市カンファ郡ネガ面ファンチョンポグロ443ボンギル82",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/76/3042376_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/76/3042376_image3_1.jpg",
+   "lat": 37.7141385185,
+   "lng": 126.3646919484,
+   "title_ko": "강화도 황청낚시터"
   },
   {
    "id": "3099802",
@@ -13093,6 +13247,34 @@
    "title_ko": "창덕궁과 후원 [유네스코 세계유산]"
   },
   {
+   "id": "4188448",
+   "title": "昌徳宮のイブキ",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "チョンノ(鐘路)区",
+   "addr": "ソウル特別市チョンノ区ユルゴクロ99 （ワリョン洞）",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/26/4112926_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/26/4112926_image3_1.jpg",
+   "lat": 37.5792316849,
+   "lng": 126.989447793,
+   "title_ko": "창덕궁 향나무"
+  },
+  {
+   "id": "4188446",
+   "title": "昌徳宮のサルナシ",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "チョンノ(鐘路)区",
+   "addr": "ソウル特別市チョンノ区ユルゴクロ99",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/09/4112909_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/09/4112909_image3_1.jpg",
+   "lat": 37.5864530224,
+   "lng": 126.9892253862,
+   "title_ko": "창덕궁 다래나무"
+  },
+  {
    "id": "281192",
    "title": "昌慶宮",
    "category": "attraction",
@@ -14070,6 +14252,20 @@
    "lat": 37.5746640029,
    "lng": 126.955642319,
    "title_ko": "독립문"
+  },
+  {
+   "id": "4188488",
+   "title": "現代苑西公園",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "チョンノ(鐘路)区",
+   "addr": "ソウル特別市チョンノ区チャンドックンギル19（ウォンソ洞）",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/09/3540909_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/09/3540909_image3_1.jpg",
+   "lat": 37.5782322346,
+   "lng": 126.9885587042,
+   "title_ko": "현대원서공원"
   },
   {
    "id": "3102851",
@@ -15472,6 +15668,20 @@
    "title_ko": "둘리뮤지엄"
   },
   {
+   "id": "4188428",
+   "title": "ナルアートセンター",
+   "category": "culture",
+   "region": "seoul",
+   "city": "クァンジン(広津)区",
+   "addr": "ソウル特別市クァンジン区ヌンドンロ76 （チャヤン洞）",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/84/3588884_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/84/3588884_image3_1.jpg",
+   "lat": 37.5373549234,
+   "lng": 127.0704133167,
+   "title_ko": "나루아트센터"
+  },
+  {
    "id": "3489323",
    "title": "ネットマーブルゲーム博物館",
    "category": "culture",
@@ -16116,6 +16326,20 @@
    "title_ko": "명동예술극장"
   },
   {
+   "id": "4188359",
+   "title": "木人博物館 木石苑",
+   "category": "culture",
+   "region": "seoul",
+   "city": "チョンノ(鐘路)区",
+   "addr": "ソウル特別市チョンノ区チャンウィムンロ5ギル46-1（プアム洞）",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/15/3540815_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/15/3540815_image3_1.jpg",
+   "lat": 37.5890182499,
+   "lng": 126.9632912949,
+   "title_ko": "목인박물관 목석원"
+  },
+  {
    "id": "707433",
    "title": "東琳メドゥプ工房",
    "category": "culture",
@@ -16156,6 +16380,20 @@
    "lat": 37.5658819712,
    "lng": 126.9713189165,
    "title_ko": "이화여고100주년기념관"
+  },
+  {
+   "id": "4188373",
+   "title": "淑明女子大学校 チョン・ヨンヤン刺繍博物館",
+   "category": "culture",
+   "region": "seoul",
+   "city": "ヨンサン(龍山)区",
+   "addr": "ソウル特別市ヨンサン区チョンパロ47ギル99（チョンパ洞3ガ） ルネサンスプラザ 1階",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/75/3505375_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/75/3505375_image3_1.jpg",
+   "lat": 37.5450385691,
+   "lng": 126.9647949576,
+   "title_ko": "숙명여자대학교 정영양자수박물관"
   },
   {
    "id": "2997455",
@@ -16282,6 +16520,20 @@
    "lat": 37.5581830981,
    "lng": 126.9842485115,
    "title_ko": "초전섬유ㆍ퀼트박물관"
+  },
+  {
+   "id": "4188335",
+   "title": "藁草生活史博物館",
+   "category": "culture",
+   "region": "seoul",
+   "city": "チョンノ(鐘路)区",
+   "addr": "ソウル特別市チョンノ区ソンギュングァンロ4ギル45（ミョンニュン2ガ）",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/26/3540826_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/26/3540826_image3_1.jpg",
+   "lat": 37.5849041343,
+   "lng": 126.9998430867,
+   "title_ko": "짚풀생활사박물관"
   },
   {
    "id": "282321",
@@ -17909,6 +18161,20 @@
    "title_ko": "서울종합운동장(잠실종합운동장)"
   },
   {
+   "id": "4188593",
+   "title": "ソンガンカヌー学校ソウル分校",
+   "category": "leisure",
+   "region": "seoul",
+   "city": "クァンジン(広津)区",
+   "addr": "ソウル特別市クァンジン区カンビョンブクロ2326（チャヤン洞） ソウルウィンドサーフィン場8号",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/38/3497538_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/38/3497538_image3_1.jpg",
+   "lat": 37.527046826,
+   "lng": 127.0794409138,
+   "title_ko": "송강카누학교 서울분교"
+  },
+  {
    "id": "3407545",
    "title": "リバーシティ水上スキー場",
    "category": "leisure",
@@ -17951,6 +18217,20 @@
    "title_ko": "경의선숲길（연트럴파크）"
   },
   {
+   "id": "4188732",
+   "title": "北漢山裾道",
+   "category": "leisure",
+   "region": "seoul",
+   "city": "ソデムン(西大門)区",
+   "addr": "ソウル特別市ソデムン区ホンウン洞",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/43/2405143_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/43/2405143_image3_1.jpg",
+   "lat": 37.594747,
+   "lng": 126.942914,
+   "title_ko": "북한산 자락길"
+  },
+  {
    "id": "998281",
    "title": "奨忠体育館",
    "category": "leisure",
@@ -17963,6 +18243,20 @@
    "lat": 37.5582390522,
    "lng": 127.0068047884,
    "title_ko": "장충체육관"
+  },
+  {
+   "id": "4188721",
+   "title": "明洞射撃場",
+   "category": "leisure",
+   "region": "seoul",
+   "city": "チュン(中)区",
+   "addr": "ソウル特別市チュン区ミョンドン8ガギル27（チュンムロ2ガ） 3階",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/08/4127708_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/08/4127708_image3_1.jpg",
+   "lat": 37.5618458471,
+   "lng": 126.9865262227,
+   "title_ko": "명동사격장"
   },
   {
    "id": "3418408",
@@ -18033,6 +18327,20 @@
    "lat": 37.5058141254,
    "lng": 126.9811002794,
    "title_ko": "현대요트 서울지점"
+  },
+  {
+   "id": "4188714",
+   "title": "蘭芝キャンプ場",
+   "category": "leisure",
+   "region": "seoul",
+   "city": "マポ(麻浦)区",
+   "addr": "ソウル特別市マポ区ハンガンナンジロ28（サンアム洞）",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/80/4103680_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/80/4103680_image3_1.jpg",
+   "lat": 37.5701840464,
+   "lng": 126.872592543,
+   "title_ko": "난지캠핑장"
   },
   {
    "id": "4013358",
@@ -18183,22 +18491,22 @@
    "title_ko": "왕가의 산책"
   },
   {
-   "id": "ko-3488421",
-   "title": "2026 国立劇場ソクソクドゥリフェスティバル",
+   "id": "4188805",
+   "title": "2026 国立劇場ソクソクトゥリフェスティバル",
    "category": "festival",
    "region": "gyeonggi",
    "city": "パジュ(坡州)市",
-   "addr": "",
-   "tel": "031-870-9110",
+   "addr": "キョンギ道パジュ市タンヒョン面ヘイリロ16",
+   "tel": "+82-31-870-9110",
    "img": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image2_1.jpg",
    "thumb": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image3_1.jpg",
    "lat": 37.7832839326,
    "lng": 126.6946859929,
+   "title_ko": "2026 국립극장 쏙쏙들이페스티벌",
    "start": "20260314",
    "end": "20261226",
-   "homepage": "https://www.ntok.go.kr/sasc",
-   "source": "kor",
-   "title_ko": "2026 국립극장 쏙쏙들이페스티벌"
+   "overview": "2026 国立劇場ソクソクトゥリフェスティバルは、国立劇場舞台芸術支援センターで開催されるフェスティバルプログラムです。市民が日常の中で気軽に舞台芸術に触れられるよう企画されました。毎月第2・第4土曜日に定期的に開催され、フェスティバルで披露されるさまざまな舞台芸術プログラムの観覧料はすべて無料です。これは地域の市民が文化を楽しむ機会を広げることを目的としています。公演会場は、国立劇場舞台芸術支援センター1階にある体験劇場「ソク」です。入場券は公演当日の12:00から現地の案内デスクで先着順に配布されます。客席の座席数によっては早めに配布終了となる場合があります。フェスティバルは、老若男女誰もが親しみやすく気軽に鑑賞でき、あらゆる世代が一緒に呼吸を合わせて楽しめるダイナミックなステージで構成されます。参加アーティストは大衆的なジャンルをベースに、それぞれの独創的なスタイルを披露します。",
+   "homepage": "https://www.ntok.go.kr/sasc"
   },
   {
    "id": "ko-4058556",
@@ -18561,22 +18869,22 @@
    "ko": true
   },
   {
-   "id": "ko-3367405",
-   "title": "비건·할랄뷰티페어",
+   "id": "4188769",
+   "title": "ヴィーガン・ハラールビューティーフェア",
    "category": "festival",
    "region": "seoul",
    "city": "カンナム(江南)区",
-   "addr": "",
-   "tel": "02-761-2586",
+   "addr": "ソウル特別市カンナム区ヨンドンデロ513（サムソン洞）",
+   "tel": "+82-2-761-2586",
    "img": "https://tong.visitkorea.or.kr/cms/resource/07/4105707_image2_1.jpg",
    "thumb": "https://tong.visitkorea.or.kr/cms/resource/07/4105707_image3_1.jpg",
    "lat": 37.5118651508,
    "lng": 127.0592035846,
+   "title_ko": "비건·할랄뷰티페어",
    "start": "20270512",
    "end": "20270514",
-   "homepage": "https://www.veganbeautyfair.com/",
-   "source": "kor",
-   "ko": true
+   "overview": "「ヴィーガン・ハラールビューティーフェア」は、2027年5月12日（水）から14日（金）までの3日間、ソウルのCoex Bホールで開催されます。ヴィーガンやハラールをはじめ、多様な価値や基準を備えたビューティーブランドと製品が一堂に会するビューティー専門の展示会で、スキンケア、メイクアップ、インナービューティーなど幅広い分野の製品を実際に見て、体験できます。特に、普段なかなか出会えない新しいブランドや製品に直接触れ、変化するビューティートレンドや新たなK-Beautyの流れを間近に感じられる特別な機会となります。ヴィーガン・ハラールビューティーに関心のある消費者はもちろん、新しいビューティーブランドや製品を探す来場者、バイヤー、業界関係者まで多様な人々が参加し、ビューティーの多様な価値と可能性を体感できる場です。",
+   "homepage": "https://www.veganbeautyfair.com/"
   }
  ]
 }
