@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:06+09:00",
+ "updated": "2026-12-10T17:17+09:00",
  "photos": [
   {
    "id": "3551001",
@@ -101,28 +101,6 @@
    "photographer": "서문교"
   },
   {
-   "id": "4184480",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/80/4184480.jpg",
-   "region": "seoul",
-   "label": {
-    "en": "Gyeongbokgung Palace",
-    "ja": "景福宮"
-   },
-   "month": "202504",
-   "photographer": "강건영"
-  },
-  {
-   "id": "4185204",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/04/4185204.jpg",
-   "region": "seoul",
-   "label": {
-    "en": "Gyeongbokgung Palace",
-    "ja": "景福宮"
-   },
-   "month": "202501",
-   "photographer": "정화수"
-  },
-  {
    "id": "3100489",
    "img": "https://tong.visitkorea.or.kr/cms2/website/89/3100489.jpg",
    "region": "seoul",
@@ -134,15 +112,26 @@
    "photographer": "황성훈"
   },
   {
-   "id": "4185119",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/19/4185119.jpg",
+   "id": "3100492",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/92/3100492.jpg",
    "region": "seoul",
    "label": {
-    "en": "Changdeokgung Palace",
-    "ja": "昌徳宮"
+    "en": "Gyeongbokgung Palace",
+    "ja": "景福宮"
    },
-   "month": "202604",
-   "photographer": "SHYU YA CHING"
+   "month": "202311",
+   "photographer": "황성훈"
+  },
+  {
+   "id": "3011407",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/07/3011407.jpg",
+   "region": "seoul",
+   "label": {
+    "en": "Gyeongbokgung Palace",
+    "ja": "景福宮"
+   },
+   "month": "202307",
+   "photographer": "홍성준"
   },
   {
    "id": "4061962",
@@ -257,6 +246,17 @@
   {
    "id": "3511909",
    "img": "https://tong.visitkorea.or.kr/cms2/website/09/3511909.jpg",
+   "region": "seoul",
+   "label": {
+    "en": "Changdeokgung Palace",
+    "ja": "昌徳宮"
+   },
+   "month": "202505",
+   "photographer": "서문교"
+  },
+  {
+   "id": "3511906",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/06/3511906.jpg",
    "region": "seoul",
    "label": {
     "en": "Changdeokgung Palace",
@@ -398,147 +398,136 @@
    "photographer": "IR 스튜디오"
   },
   {
-   "id": "4185797",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/97/4185797.jpg",
+   "id": "4062102",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/02/4062102.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
+   "month": "202510",
+   "photographer": "정규진"
   },
   {
-   "id": "4185800",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/00/4185800.jpg",
+   "id": "4062103",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/03/4062103.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
+   "month": "202510",
+   "photographer": "정규진"
   },
   {
-   "id": "4185802",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/02/4185802.jpg",
+   "id": "3590035",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/35/3590035.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
+   "month": "202509",
+   "photographer": "서문교"
   },
   {
-   "id": "4185816",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/16/4185816.jpg",
+   "id": "3589356",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/56/3589356.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
+   "month": "202509",
+   "photographer": "서문교"
   },
   {
-   "id": "4185818",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/18/4185818.jpg",
+   "id": "3538417",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/17/3538417.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
+   "month": "202506",
+   "photographer": "한건우"
   },
   {
-   "id": "4185820",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/20/4185820.jpg",
+   "id": "3538483",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/83/3538483.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
+   "month": "202506",
+   "photographer": "한건우"
   },
   {
-   "id": "4185822",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/22/4185822.jpg",
+   "id": "3538484",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/84/3538484.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
+   "month": "202506",
+   "photographer": "한건우"
   },
   {
-   "id": "4185824",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/24/4185824.jpg",
+   "id": "3538485",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/85/3538485.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
+   "month": "202506",
+   "photographer": "한건우"
   },
   {
-   "id": "4185832",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/32/4185832.jpg",
+   "id": "3538486",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/86/3538486.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
+   "month": "202506",
+   "photographer": "한건우"
   },
   {
-   "id": "4185834",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/34/4185834.jpg",
+   "id": "3538487",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/87/3538487.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
+   "month": "202506",
+   "photographer": "한건우"
   },
   {
-   "id": "4185836",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/36/4185836.jpg",
+   "id": "3538488",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/88/3538488.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
+   "month": "202506",
+   "photographer": "한건우"
   },
   {
-   "id": "4185838",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/38/4185838.jpg",
+   "id": "3538489",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/89/3538489.jpg",
    "region": "seoul",
    "label": {
     "en": "Namsan",
     "ja": "南山"
    },
-   "month": "202609",
-   "photographer": "장재윤"
-  },
-  {
-   "id": "4185039",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/39/4185039.jpg",
-   "region": "seoul",
-   "label": {
-    "en": "Han River",
-    "ja": "漢江"
-   },
-   "month": "202511",
-   "photographer": "권윤재"
+   "month": "202506",
+   "photographer": "한건우"
   },
   {
    "id": "4063123",
@@ -653,6 +642,17 @@
   {
    "id": "4063109",
    "img": "https://tong.visitkorea.or.kr/cms2/website/09/4063109.jpg",
+   "region": "seoul",
+   "label": {
+    "en": "Han River",
+    "ja": "漢江"
+   },
+   "month": "202511",
+   "photographer": "한건우"
+  },
+  {
+   "id": "4063110",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/10/4063110.jpg",
    "region": "seoul",
    "label": {
     "en": "Han River",
@@ -816,26 +816,15 @@
    "photographer": "한국관광공사 이범수"
   },
   {
-   "id": "4185188",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/88/4185188.jpg",
-   "region": "gyeonggi",
+   "id": "1304765",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/65/1304765.jpg",
+   "region": "seoul",
    "label": {
-    "en": "Suwon Hwaseong",
-    "ja": "水原華城"
+    "en": "Gwanghwamun",
+    "ja": "光化門"
    },
-   "month": "202605",
-   "photographer": "김준호"
-  },
-  {
-   "id": "4185144",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/44/4185144.jpg",
-   "region": "gyeonggi",
-   "label": {
-    "en": "Suwon Hwaseong",
-    "ja": "水原華城"
-   },
-   "month": "202604",
-   "photographer": "손명권"
+   "month": "201105",
+   "photographer": "한국관광공사 이범수"
   },
   {
    "id": "3539290",
@@ -939,6 +928,28 @@
   {
    "id": "3343236",
    "img": "https://tong.visitkorea.or.kr/cms2/website/36/3343236.jpg",
+   "region": "gyeonggi",
+   "label": {
+    "en": "Suwon Hwaseong",
+    "ja": "水原華城"
+   },
+   "month": "202406",
+   "photographer": "김주원"
+  },
+  {
+   "id": "3343235",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/35/3343235.jpg",
+   "region": "gyeonggi",
+   "label": {
+    "en": "Suwon Hwaseong",
+    "ja": "水原華城"
+   },
+   "month": "202406",
+   "photographer": "김주원"
+  },
+  {
+   "id": "3343234",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/34/3343234.jpg",
    "region": "gyeonggi",
    "label": {
     "en": "Suwon Hwaseong",
@@ -1872,28 +1883,6 @@
    "photographer": "한국관광공사 이범수"
   },
   {
-   "id": "4185136",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/36/4185136.jpg",
-   "region": "incheon",
-   "label": {
-    "en": "Incheon",
-    "ja": "仁川"
-   },
-   "month": "202605",
-   "photographer": "정재윤"
-  },
-  {
-   "id": "4185135",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/35/4185135.jpg",
-   "region": "incheon",
-   "label": {
-    "en": "Incheon",
-    "ja": "仁川"
-   },
-   "month": "202603",
-   "photographer": "이근섭"
-  },
-  {
    "id": "4061986",
    "img": "https://tong.visitkorea.or.kr/cms2/website/86/4061986.jpg",
    "region": "incheon",
@@ -2008,8 +1997,8 @@
    "img": "https://tong.visitkorea.or.kr/cms2/website/96/4061996.jpg",
    "region": "incheon",
    "label": {
-    "en": "Ganghwa",
-    "ja": "江華"
+    "en": "Incheon",
+    "ja": "仁川"
    },
    "month": "202510",
    "photographer": "김지연"
@@ -2019,8 +2008,8 @@
    "img": "https://tong.visitkorea.or.kr/cms2/website/97/4061997.jpg",
    "region": "incheon",
    "label": {
-    "en": "Ganghwa",
-    "ja": "江華"
+    "en": "Incheon",
+    "ja": "仁川"
    },
    "month": "202510",
    "photographer": "김지연"
@@ -2158,17 +2147,6 @@
    "photographer": "김지연"
   },
   {
-   "id": "4185067",
-   "img": "https://tong.visitkorea.or.kr/cms2/website/67/4185067.jpg",
-   "region": "incheon",
-   "label": {
-    "en": "Songdo",
-    "ja": "松島"
-   },
-   "month": "202410",
-   "photographer": "최동혁"
-  },
-  {
    "id": "3344649",
    "img": "https://tong.visitkorea.or.kr/cms2/website/49/3344649.jpg",
    "region": "incheon",
@@ -2281,6 +2259,17 @@
   {
    "id": "3344707",
    "img": "https://tong.visitkorea.or.kr/cms2/website/07/3344707.jpg",
+   "region": "incheon",
+   "label": {
+    "en": "Songdo",
+    "ja": "松島"
+   },
+   "month": "202406",
+   "photographer": "정규진"
+  },
+  {
+   "id": "3344724",
+   "img": "https://tong.visitkorea.or.kr/cms2/website/24/3344724.jpg",
    "region": "incheon",
    "label": {
     "en": "Songdo",
