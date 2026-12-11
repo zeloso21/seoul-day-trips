@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:17+09:00",
+ "updated": "2026-12-11T18:44+09:00",
  "places": [
   {
    "id": "4226894",
@@ -38468,8 +38468,8 @@
    "city": "Jemulpo-gu",
    "addr": "3 Geumgok-ro, Jemulpo-gu, Incheon",
    "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/27/2601527_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/27/2601527_image3_1.jpg",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/49/4120149_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/49/4120149_image3_1.jpg",
    "lat": 37.4727254518,
    "lng": 126.636129876,
    "title_ko": "배다리 헌책방 골목"
@@ -42437,6 +42437,20 @@
    "title_ko": "파라다이스시티 원더박스"
   },
   {
+   "id": "3364907",
+   "title": "RE:BERRY Clinic Incheon Airport",
+   "category": "attraction",
+   "region": "incheon",
+   "city": "Yeongjong-gu",
+   "addr": "(3rd Floor), 20 Haneuljungang-ro 195beon-gil, Yeongjong-gu, Incheon",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.4891252302,
+   "lng": 126.5614608526,
+   "title_ko": "리베리의원 인천공항점"
+  },
+  {
    "id": "4180183",
    "title": "RENE CLINIC",
    "category": "attraction",
@@ -42463,20 +42477,6 @@
    "lat": 37.7626142885,
    "lng": 126.2373448684,
    "title_ko": "랑이네 이음 정미소"
-  },
-  {
-   "id": "3364907",
-   "title": "Reberryclinic Yeongjongdo",
-   "category": "attraction",
-   "region": "incheon",
-   "city": "Yeongjong-gu",
-   "addr": "(3rd Floor), 20 Haneuljungang-ro 195beon-gil, Yeongjong-gu, Incheon",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.4891252302,
-   "lng": 126.5614608526,
-   "title_ko": "리베리의원 영종도점"
   },
   {
    "id": "3100288",
@@ -55498,6 +55498,34 @@
    "title_ko": "채석장 전망대"
   },
   {
+   "id": "3574827",
+   "title": "RE:BERRY Clinic Gangnam",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Seocho-gu",
+   "addr": "B1 Floor, KI Tower, 8 Gangnam-daero 69-gil, Seocho-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5018444838,
+   "lng": 127.0246533525,
+   "title_ko": "리베리의원 강남점"
+  },
+  {
+   "id": "3575735",
+   "title": "RE:BERRY Clinic Myeongdong",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Jung-gu",
+   "addr": "#201, 2nd Floor & #301, 3rd Floor, 58 Myeongdong 10-gil, Jung-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5612892559,
+   "lng": 126.9857402168,
+   "title_ko": "리베리의원 명동점"
+  },
+  {
    "id": "3367607",
    "title": "REDTABLE INC.",
    "category": "attraction",
@@ -55580,34 +55608,6 @@
    "lat": 37.542214977,
    "lng": 127.0584321632,
    "title_ko": "리얼월드 성수"
-  },
-  {
-   "id": "3574827",
-   "title": "Reberry Clinic Gangnam",
-   "category": "attraction",
-   "region": "seoul",
-   "city": "Seocho-gu",
-   "addr": "B1 Floor, KI Tower, 8 Gangnam-daero 69-gil, Seocho-gu, Seoul",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.5018444838,
-   "lng": 127.0246533525,
-   "title_ko": "리베리의원 강남점"
-  },
-  {
-   "id": "3575735",
-   "title": "Reberry Clinic Myeongdong",
-   "category": "attraction",
-   "region": "seoul",
-   "city": "Jung-gu",
-   "addr": "#201, 2nd Floor & #301, 3rd Floor, 58 Myeongdong 10-gil, Jung-gu, Seoul",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.5612892559,
-   "lng": 126.9857402168,
-   "title_ko": "리베리의원 명동점"
   },
   {
    "id": "669211",
@@ -56400,8 +56400,8 @@
    "city": "Yangcheon-gu",
    "addr": "20, Nambusunhwan-ro 64-gil, Yangcheon-gu, Seoul",
    "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/15/2611715_image2_1.bmp",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/15/2611715_image3_1.bmp",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/87/4002487_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/87/4002487_image3_1.jpg",
    "lat": 37.5273629161,
    "lng": 126.8300481563,
    "title_ko": "서서울호수공원"
@@ -63998,8 +63998,8 @@
    "city": "Gangnam-gu",
    "addr": "12-9, Teheran-ro 92-gil, Gangnam-gu, Seoul",
    "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/84/1837284_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/84/1837284_image3_1.jpg",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/74/3507874_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/74/3507874_image3_1.jpg",
    "lat": 37.5067640257,
    "lng": 127.0604596054,
    "title_ko": "한국문화의집"
@@ -68209,8 +68209,8 @@
    "city": "Jung-gu",
    "addr": "38, Eulji-ro 1-gil, Jung-gu, Seoul",
    "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/44/399344_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/44/399344_image3_1.jpg",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/72/3083872_image2_1.JPG",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/72/3083872_image3_1.JPG",
    "lat": 37.5677440235,
    "lng": 126.9798657225,
    "title_ko": "북어국집"
@@ -70309,8 +70309,8 @@
    "city": "Jung-gu",
    "addr": "241, Dongho-ro, Jung-gu, Seoul",
    "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/07/2017907_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/07/2017907_image3_1.jpg",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/06/3083906_image2_1.JPG",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/06/3083906_image3_1.JPG",
    "lat": 37.5581845649,
    "lng": 127.0067883691,
    "title_ko": "장충체육관"
@@ -71978,6 +71978,24 @@
    "start": "20261231",
    "end": "20261231",
    "homepage": "https://겨울엔양평.kr",
+   "source": "kor",
+   "ko": true
+  },
+  {
+   "id": "ko-674004",
+   "title": "광진구 아차산 새해맞이 축제",
+   "category": "festival",
+   "region": "seoul",
+   "city": "Gwangjin-gu",
+   "addr": "",
+   "tel": "02-450-7596",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image3_1.jpg",
+   "lat": 37.5518970832,
+   "lng": 127.1012457289,
+   "start": "20270101",
+   "end": "20270101",
+   "homepage": "",
    "source": "kor",
    "ko": true
   },

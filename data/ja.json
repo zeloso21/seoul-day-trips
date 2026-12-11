@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:17+09:00",
+ "updated": "2026-12-11T18:44+09:00",
  "places": [
   {
    "id": "4137320",
@@ -16326,6 +16326,20 @@
    "title_ko": "임진강 황포돛배"
   },
   {
+   "id": "4254308",
+   "title": "臨津江（漣川）",
+   "category": "attraction",
+   "region": "gyeonggi",
+   "city": "ヨンチョン(漣川)郡",
+   "addr": "キョンギ道ヨンチョン郡クンナム面ワンニム里",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/25/3534125_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/25/3534125_image3_1.jpg",
+   "lat": 37.9154358319,
+   "lng": 126.8261181214,
+   "title_ko": "임진강（연천）"
+  },
+  {
    "id": "4244017",
    "title": "臨津閣スプルヌリ",
    "category": "attraction",
@@ -16778,13 +16792,13 @@
    "title": "華城市ウリ花植物園",
    "category": "attraction",
    "region": "gyeonggi",
-   "city": "華城市",
-   "addr": "キョンギ道ファソン市パルタン面サミルマンセロ777-17",
+   "city": "ファソン(華城)市",
+   "addr": "キョンギ道ファソン市マンセ区パルタン面サミルマンセロ777-17",
    "tel": "",
    "img": "https://tong.visitkorea.or.kr/cms/resource/40/1996940_image2_1.jpg",
    "thumb": "https://tong.visitkorea.or.kr/cms/resource/40/1996940_image3_1.jpg",
-   "lat": 37.1160158775,
-   "lng": 126.8824145659,
+   "lat": 37.1159765655,
+   "lng": 126.8816766885,
    "title_ko": "화성시 우리꽃 식물원"
   },
   {
@@ -36233,20 +36247,6 @@
    "lat": 38.0183003102,
    "lng": 127.0139559861,
    "title_ko": "임진강 주상절리 카약"
-  },
-  {
-   "id": "4188711",
-   "title": "臨津江（漣川）",
-   "category": "leisure",
-   "region": "gyeonggi",
-   "city": "ヨンチョン(漣川)郡",
-   "addr": "キョンギ道ヨンチョン郡クンナム面ワンニム里",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/24/3534124_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/24/3534124_image3_1.jpg",
-   "lat": 38.0058263764,
-   "lng": 127.009481869,
-   "title_ko": "임진강（연천）"
   },
   {
    "id": "4195633",
@@ -58787,6 +58787,20 @@
    "title_ko": "어둠속의대화 북촌점"
   },
   {
+   "id": "4255318",
+   "title": "DYNAMIC MAZE仁寺洞",
+   "category": "culture",
+   "region": "seoul",
+   "city": "チョンノ(鐘路)区",
+   "addr": "ソウル特別市チョンノ区インサドンギル12（インサ洞） テイルビル地下1階",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/94/3540794_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/94/3540794_image3_1.jpg",
+   "lat": 37.5718961548,
+   "lng": 126.9872305589,
+   "title_ko": "다이나믹메이즈 인사동"
+  },
+  {
    "id": "3031755",
    "title": "Dミュージアム聖水",
    "category": "culture",
@@ -69044,6 +69058,24 @@
    "start": "20261231",
    "end": "20261231",
    "homepage": "https://겨울엔양평.kr",
+   "source": "kor",
+   "ko": true
+  },
+  {
+   "id": "ko-674004",
+   "title": "광진구 아차산 새해맞이 축제",
+   "category": "festival",
+   "region": "seoul",
+   "city": "クァンジン(広津)区",
+   "addr": "",
+   "tel": "02-450-7596",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image3_1.jpg",
+   "lat": 37.5518970832,
+   "lng": 127.1012457289,
+   "start": "20270101",
+   "end": "20270101",
+   "homepage": "",
    "source": "kor",
    "ko": true
   },
