@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:07+09:00",
+ "updated": "2026-12-13T16:58+09:00",
  "places": [
   {
    "id": "4226894",
@@ -71728,24 +71728,6 @@
    "end": "20270307",
    "overview": "Yangpyeong Icefish Festival takes place in Soomy Village in winters. Residents are preparing for the festival to welcome all visitors including families, couples, groups and others. During the festival, visitors can eat warm fish cakes and roasted chestnuts. Aside from ice fishing, other traditional winter activities such as jjinbbang-making (steamed bun with red bean filling) are available, as well as ATV rides.",
    "homepage": ""
-  },
-  {
-   "id": "ko-4181939",
-   "title": "춤춤5：Together",
-   "category": "festival",
-   "region": "seoul",
-   "city": "Jung-gu",
-   "addr": "",
-   "tel": "02-6406-6009",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image3_1.jpg",
-   "lat": 37.55954227,
-   "lng": 126.9947387353,
-   "start": "20261211",
-   "end": "20261212",
-   "homepage": "",
-   "source": "kor",
-   "ko": true
   },
   {
    "id": "3043397",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:44+09:00",
+ "updated": "2026-12-13T16:58+09:00",
  "places": [
   {
    "id": "4137320",
@@ -68824,24 +68824,6 @@
    "start": "20261205",
    "end": "20270307",
    "homepage": "https://soomyland.com/main/main.php",
-   "source": "kor",
-   "ko": true
-  },
-  {
-   "id": "ko-4181939",
-   "title": "춤춤5：Together",
-   "category": "festival",
-   "region": "seoul",
-   "city": "チュン(中)区",
-   "addr": "",
-   "tel": "02-6406-6009",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image3_1.jpg",
-   "lat": 37.55954227,
-   "lng": 126.9947387353,
-   "start": "20261211",
-   "end": "20261212",
-   "homepage": "",
    "source": "kor",
    "ko": true
   },
