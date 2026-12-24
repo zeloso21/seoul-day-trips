@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:24+09:00",
+ "updated": "2026-12-24T08:43+09:00",
  "places": [
   {
    "id": "1426597",
@@ -961,10 +961,10 @@
    "city": "Paju-si",
    "addr": "238 Seolmacheon-ro, Jeokseong-myeon, Paju-si, Gyeonggi-do",
    "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.938277058,
-   "lng": 126.947607672,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/43/4123243_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/43/4123243_image3_1.jpg",
+   "lat": 37.9382203923,
+   "lng": 126.947591552,
    "title_ko": "감악산 출렁다리"
   },
   {
@@ -1759,8 +1759,8 @@
    "city": "Pocheon-si",
    "addr": "35 Cheongsin-ro 947beon-gil, Sinbuk-myeon, Pocheon-si, Gyeonggi-do",
    "tel": "",
-   "img": "",
-   "thumb": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/19/4274919_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/19/4274919_image3_1.jpg",
    "lat": 37.96582037,
    "lng": 127.1311477531,
    "title_ko": "허브아일랜드"
@@ -2095,10 +2095,10 @@
    "city": "Paju-si",
    "addr": "1857, Yulgok-ro, Jeokseong-myeon, Paju-si, Gyeonggi-do",
    "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.9650701065,
-   "lng": 126.8897010962,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/21/2991121_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/21/2991121_image3_1.jpg",
+   "lat": 37.9650132803,
+   "lng": 126.889685345,
    "title_ko": "임진강 황포돛배"
   },
   {
@@ -2179,8 +2179,8 @@
    "city": "Hwaseong-si",
    "addr": "Jebu-ri, Seosin-myeon, Hwaseong-si, Gyeonggi-do",
    "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/78/2936078_image2_1.bmp",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/78/2936078_image3_1.bmp",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/26/3540126_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/26/3540126_image3_1.jpg",
    "lat": 37.1753159051,
    "lng": 126.6184202675,
    "title_ko": "제부도 해안산책로(제비꼬리길)"
@@ -2459,10 +2459,10 @@
    "city": "Paju-si",
    "addr": "313 Gisan-ro, Gwangtan-myeon, Paju-si, Gyeonggi-do",
    "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.7730015335,
-   "lng": 126.9279142129,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/53/4123253_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/53/4123253_image3_1.jpg",
+   "lat": 37.7729483664,
+   "lng": 126.9278989263,
    "title_ko": "마장호수 출렁다리"
   },
   {
@@ -3010,6 +3010,20 @@
    "lat": 37.7709088238,
    "lng": 126.7115472802,
    "title_ko": "파주 장릉(인조, 인열왕후) [유네스코 세계문화유산]"
+  },
+  {
+   "id": "823146",
+   "title": "Paju Unification Park",
+   "category": "attraction",
+   "region": "gyeonggi",
+   "city": "Paju-si",
+   "addr": "1586-24, Tongil-ro, Paju-si, Gyeonggi-do",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/76/3383776_image2_1.JPG",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/76/3383776_image3_1.JPG",
+   "lat": 37.8512670797,
+   "lng": 126.7905511278,
+   "title_ko": "통일공원(파주)"
   },
   {
    "id": "264387",
@@ -5758,20 +5772,6 @@
    "title_ko": "홍춘관"
   },
   {
-   "id": "3426387",
-   "title": "Hwacheong Galbi",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "Suwon-si",
-   "addr": "12 Changnyong-daero 41beon-gil, Paldal-gu, Suwon-si, Gyeonggi-do",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.2831962011,
-   "lng": 127.0202946382,
-   "title_ko": "화청갈비"
-  },
-  {
    "id": "4011186",
    "title": "Hwanggeumeojang",
    "category": "food",
@@ -5826,20 +5826,6 @@
    "lat": 37.6849977018,
    "lng": 126.8060518812,
    "title_ko": "제주하영 본점"
-  },
-  {
-   "id": "3431544",
-   "title": "Jeongtong Budaegogi",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "Uijeongbu-si",
-   "addr": "경기도 의정부시 호국로 1102",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/73/2867373_image2_1.JPG",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/73/2867373_image3_1.JPG",
-   "lat": 37.7429456944,
-   "lng": 127.0262144235,
-   "title_ko": "정통부대고기"
   },
   {
    "id": "3097062",
@@ -5938,20 +5924,6 @@
    "lat": 37.6371289998,
    "lng": 127.380919072,
    "title_ko": "내추럴가든529"
-  },
-  {
-   "id": "3426385",
-   "title": "Sambuja Galbi Woncheon Branch",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "Suwon-si",
-   "addr": "335 Jungbu-daero, Yeongtong-gu, Suwon-si, Gyeonggi-do",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.2736562173,
-   "lng": 127.0526197492,
-   "title_ko": "삼부자갈비 원천점"
   },
   {
    "id": "3099559",
@@ -6099,7 +6071,7 @@
    "category": "food",
    "region": "gyeonggi",
    "city": "Wonmi-gu, Bucheon-si",
-   "addr": "190-1 Sinheung-ro, Wonmi-gu, Bucheon-si, Gyeonggi-do Commercial Building 2, 1st Floor, Rooms 112-113",
+   "addr": "190-1 Sinheung-ro, Wonmi-gu, Bucheon-si, Gyeonggi-do (Jung-dong) Commercial Building 2, 1st Floor, Rooms 112-113",
    "tel": "",
    "img": "https://tong.visitkorea.or.kr/cms/resource/89/4070189_image2_1.jpg",
    "thumb": "https://tong.visitkorea.or.kr/cms/resource/89/4070189_image3_1.jpg",
@@ -6190,20 +6162,6 @@
    "lat": 38.166429774,
    "lng": 127.1877429024,
    "title_ko": "담터오지캠핑장"
-  },
-  {
-   "id": "3098423",
-   "title": "Danggol Fishing Area",
-   "category": "leisure",
-   "region": "gyeonggi",
-   "city": "Hwaseong-si",
-   "addr": "Jangan-ri, Jangan-myeon, Hwaseong-si, Gyeonggi-do",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/38/3031638_image2_1.JPG",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/38/3031638_image3_1.JPG",
-   "lat": 37.0556114497,
-   "lng": 126.8653955486,
-   "title_ko": "당골낚시터"
   },
   {
    "id": "3404670",
@@ -6554,20 +6512,6 @@
    "lat": 37.0704800922,
    "lng": 127.1678754156,
    "title_ko": "성은낚시터"
-  },
-  {
-   "id": "3404281",
-   "title": "Surfing Zone",
-   "category": "leisure",
-   "region": "gyeonggi",
-   "city": "Osan-si",
-   "addr": "19 Semayeok-ro 41beon-gil, Osan-si, Gyeonggi-do",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/03/2761603_image2_1.jpeg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/03/2761603_image2_1.jpeg",
-   "lat": 37.1847635618,
-   "lng": 127.0433147428,
-   "title_ko": "서핑존"
   },
   {
    "id": "266925",
@@ -7207,8 +7151,8 @@
    "city": "Ganghwa-gun",
    "addr": "18, Haeandong-ro 1366beon-gil, Ganghwa-gun, Incheon",
    "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/72/1579072_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/72/1579072_image3_1.jpg",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/99/4167299_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/99/4167299_image3_1.jpg",
    "lat": 37.7334821532,
    "lng": 126.517100737,
    "title_ko": "갑곶돈대"
@@ -7263,8 +7207,8 @@
    "city": "Ganghwa-gun",
    "addr": "394, Ganghwa-daero, Ganghwa-gun, Incheon",
    "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/52/1575652_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/52/1575652_image3_1.jpg",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/01/4167301_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/01/4167301_image3_1.jpg",
    "lat": 37.7508294681,
    "lng": 126.4854228007,
    "title_ko": "고려궁지"
@@ -9529,13 +9473,13 @@
    "category": "attraction",
    "region": "seoul",
    "city": "Yongsan-gu",
-   "addr": "7 Sinheung-ro 36-gil, Yongsan-gu, Seoul",
+   "addr": "7 Sinheung-ro 36-gil, Yongsan-gu, Seoul (Huam-dong) 2F",
    "tel": "",
    "img": "https://tong.visitkorea.or.kr/cms/resource/82/3523282_image2_1.jpg",
    "thumb": "https://tong.visitkorea.or.kr/cms/resource/82/3523282_image3_1.jpg",
-   "lat": 37.546467755,
-   "lng": 126.9821240366,
-   "title_ko": "아티스푼"
+   "lat": 37.5464134221,
+   "lng": 126.9821102897,
+   "title_ko": "아티스푼(ARTEASPOON)"
   },
   {
    "id": "3453616",
@@ -12869,6 +12813,20 @@
    "title_ko": "꿩고개공원"
   },
   {
+   "id": "3473879",
+   "title": "Kleam Clinic Hongdae",
+   "category": "attraction",
+   "region": "seoul",
+   "city": "Mapo-gu",
+   "addr": "3F, L7 Hongdae by LOTTE, 141 Yanghwa-ro, Mapo-gu, Seoul",
+   "tel": "",
+   "img": "",
+   "thumb": "",
+   "lat": 37.5557534794,
+   "lng": 126.9216694617,
+   "title_ko": "클림의원 홍대점"
+  },
+  {
    "id": "4137390",
    "title": "Kleam Clinic Myeongdong",
    "category": "attraction",
@@ -12881,20 +12839,6 @@
    "lat": 37.5639981807,
    "lng": 126.9847370548,
    "title_ko": "클림의원 명동점"
-  },
-  {
-   "id": "3473879",
-   "title": "Kleam Skin Clinic Hongdae",
-   "category": "attraction",
-   "region": "seoul",
-   "city": "Mapo-gu",
-   "addr": "3F, 141 Yanghwa-ro, Mapo-gu, Seoul",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.5557534716,
-   "lng": 126.9216695047,
-   "title_ko": "클림의원 홍대점"
   },
   {
    "id": "3366054",
@@ -15847,20 +15791,6 @@
    "lat": 37.5738766687,
    "lng": 126.9831652256,
    "title_ko": "템플스테이 홍보관"
-  },
-  {
-   "id": "3365967",
-   "title": "The 3.0 Clinic",
-   "category": "attraction",
-   "region": "seoul",
-   "city": "Gangnam-gu",
-   "addr": "(4th Floor, Cham Building, Sinsa-dong), 48 Apgujeong-ro 28-gil, Gangnam-gu, Seoul",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.5234184681,
-   "lng": 127.0274566711,
-   "title_ko": "더3.0피부과의원"
   },
   {
    "id": "3466682",
@@ -20582,17 +20512,17 @@
   },
   {
    "id": "2947879",
-   "title": "Gyeongui Line Forest Park (Yeontral Park)",
+   "title": "Gyeongui Line Forest Park",
    "category": "leisure",
    "region": "seoul",
    "city": "Mapo-gu",
-   "addr": "133, Donggyo-ro 51-gil, Mapo-gu, Seoul",
+   "addr": "Yeonnam-dong, Mapo-gu, Seoul",
    "tel": "",
    "img": "https://tong.visitkorea.or.kr/cms/resource/29/4067529_image2_1.jpg",
    "thumb": "https://tong.visitkorea.or.kr/cms/resource/29/4067529_image3_1.jpg",
-   "lat": 37.5664903133,
-   "lng": 126.9197521798,
-   "title_ko": "경의선숲길(연트럴파크)"
+   "lat": 37.561696,
+   "lng": 126.923056,
+   "title_ko": "경의선숲길"
   },
   {
    "id": "2997406",
@@ -21251,42 +21181,6 @@
    "end": "20261227",
    "overview": "The Hangang River Festival offers cozy comfort to weary hearts and warm encouragement at the end of the year. Visitors can enjoy traditional patterns at the various riverside rest areas and enjoy traditional winter activities like kite-flying and sledding. Celebrate the holiday season with a visit to the Christmas market, winter-themed photo spots, or a yacht or cruise experience on the river. The Hangang River Festival aims to help all visitors cast away their hardships and take with only joyful and happy memories into the new year.",
    "homepage": ""
-  },
-  {
-   "id": "ko-4185183",
-   "title": "2026 소공인 페스타",
-   "category": "festival",
-   "region": "seoul",
-   "city": "Gangnam-gu",
-   "addr": "",
-   "tel": "02-2231-3694",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image3_1.jpg",
-   "lat": 37.495678659,
-   "lng": 127.0719120293,
-   "start": "20261222",
-   "end": "20261223",
-   "homepage": "https://sogonginfesta.kr/",
-   "source": "kor",
-   "ko": true
-  },
-  {
-   "id": "ko-2802077",
-   "title": "2026 과학영재교육 페스티벌",
-   "category": "festival",
-   "region": "seoul",
-   "city": "Gangnam-gu",
-   "addr": "",
-   "tel": "02-559-3887",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image3_1.jpg",
-   "lat": 37.5007217702,
-   "lng": 127.030740311,
-   "start": "20261223",
-   "end": "20261223",
-   "homepage": "https://sgf.kosac.re.kr/sgf2026",
-   "source": "kor",
-   "ko": true
   },
   {
    "id": "2758139",
