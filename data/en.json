@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:43+09:00",
+ "updated": "2026-12-25T08:27+09:00",
  "places": [
   {
    "id": "1426597",
@@ -703,16 +703,16 @@
   },
   {
    "id": "3574617",
-   "title": "Dongpyun Korean Medicine Clinic",
+   "title": "Dongpyunbubu Korean Medicine Clinic",
    "category": "attraction",
    "region": "gyeonggi",
-   "city": "Anyang-si",
+   "city": "Dongan-gu, Anyang-si",
    "addr": "#202, 2nd Floor, 188 Burim-ro, Dongan-gu, Anyang-si, Gyeonggi-do",
    "tel": "",
    "img": "",
    "thumb": "",
-   "lat": 37.3997288677,
-   "lng": 126.9616244818,
+   "lat": 37.3996757545,
+   "lng": 126.9616111191,
    "title_ko": "동편부부한의원"
   },
   {
@@ -5758,6 +5758,20 @@
    "title_ko": "헬로오드리"
   },
   {
+   "id": "3097499",
+   "title": "Hesse Garden",
+   "category": "food",
+   "region": "gyeonggi",
+   "city": "Yangju-si",
+   "addr": "111 Hoguk-ro 550beon-gil, Jangheung-myeon, Yangju-si, Gyeonggi-do",
+   "tel": "",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/68/2603468_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/68/2603468_image3_1.jpg",
+   "lat": 37.7186366895,
+   "lng": 126.9781782325,
+   "title_ko": "(유)헤세의정원"
+  },
+  {
    "id": "922517",
    "title": "Hongchungwan",
    "category": "food",
@@ -5812,20 +5826,6 @@
    "lat": 37.0099114862,
    "lng": 127.2694672907,
    "title_ko": "장안면옥"
-  },
-  {
-   "id": "3013911",
-   "title": "Jeju Hayeong - Main Branch",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "Ilsandong-gu, Goyang-si",
-   "addr": "157, Dongguk-ro, Ilsandong-gu, Goyang-si, Gyeonggi-do",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.6849977018,
-   "lng": 126.8060518812,
-   "title_ko": "제주하영 본점"
   },
   {
    "id": "3097062",
@@ -9441,7 +9441,7 @@
   },
   {
    "id": "3367052",
-   "title": "AB Plastic Surgery",
+   "title": "AB Plastic Surgery Korea",
    "category": "attraction",
    "region": "seoul",
    "city": "Seocho-gu",
@@ -10222,20 +10222,6 @@
    "lat": 37.5188612288,
    "lng": 126.903934718,
    "title_ko": "CM병원"
-  },
-  {
-   "id": "3441544",
-   "title": "CMC Confidence",
-   "category": "attraction",
-   "region": "seoul",
-   "city": "Gangnam-gu",
-   "addr": "#207, Ra-dong, 14 Eonju-ro 148-gil, Gangnam-gu, Seoul",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.5205717242,
-   "lng": 127.0356782255,
-   "title_ko": "씨엠씨 컨피던스"
   },
   {
    "id": "3366188",
@@ -16633,20 +16619,6 @@
    "title_ko": "영카이브 성수점"
   },
   {
-   "id": "3364611",
-   "title": "Youth Clinic",
-   "category": "attraction",
-   "region": "seoul",
-   "city": "Yeongdeungpo-gu",
-   "addr": "(4th Floor, Islex), 108 Uisadang-daero, Yeongdeungpo-gu, Seoul",
-   "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.5210641098,
-   "lng": 126.9240022713,
-   "title_ko": "유스의원"
-  },
-  {
    "id": "3575462",
    "title": "Youus Tours",
    "category": "attraction",
@@ -19559,20 +19531,6 @@
    "title_ko": "마복림할머니집"
   },
   {
-   "id": "3061972",
-   "title": "Maison Hannam",
-   "category": "food",
-   "region": "seoul",
-   "city": "Yongsan-gu",
-   "addr": "24 UN village 3-gil, Yongsan-gu, Seoul",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/58/3045758_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/58/3045758_image3_1.jpg",
-   "lat": 37.5343030538,
-   "lng": 127.0129382404,
-   "title_ko": "메종 한남"
-  },
-  {
    "id": "3574206",
    "title": "Mallijihwa Main Branch",
    "category": "food",
@@ -19755,20 +19713,6 @@
    "title_ko": "외고집설렁탕"
   },
   {
-   "id": "3409453",
-   "title": "Ongeundal",
-   "category": "food",
-   "region": "seoul",
-   "city": "Seongdong-gu",
-   "addr": "41-1, Seongsui-ro 7-gil, Seongdong-gu, Seoul",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/61/2900861_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/61/2900861_image3_1.jpg",
-   "lat": 37.5427861223,
-   "lng": 127.0530149062,
-   "title_ko": "옹근달"
-  },
-  {
    "id": "2672118",
    "title": "Onmaeul",
    "category": "food",
@@ -19809,20 +19753,6 @@
    "lat": 37.569425294,
    "lng": 126.9316807626,
    "title_ko": "피터팬1978"
-  },
-  {
-   "id": "3469860",
-   "title": "Palgakdo Main Branch",
-   "category": "food",
-   "region": "seoul",
-   "city": "Guro-gu",
-   "addr": "643 Gyeongin-ro, Guro-gu, Seoul",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/82/3441582_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/82/3441582_image3_1.jpg",
-   "lat": 37.5081899366,
-   "lng": 126.8865560464,
-   "title_ko": "팔각도 본점"
   },
   {
    "id": "4153742",
