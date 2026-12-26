@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:27+09:00",
+ "updated": "2026-12-27T07:47+09:00",
  "places": [
   {
    "id": "1426597",
@@ -5982,20 +5982,6 @@
    "title_ko": "솥뚜껑닭볶음탕"
   },
   {
-   "id": "3046403",
-   "title": "Starbucks The Buckhangang R",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "Namyangju-si",
-   "addr": "1098 Bukhangang-ro Hwado-eup, Namyangju-si, Gyeonggi-do",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/92/3039492_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/92/3039492_image3_1.jpg",
-   "lat": 37.6125110373,
-   "lng": 127.3420227215,
-   "title_ko": "스타벅스 더북한강R"
-  },
-  {
    "id": "2997407",
    "title": "Susan Park",
    "category": "food",
@@ -6022,20 +6008,6 @@
    "lat": 37.7492343556,
    "lng": 127.2073382905,
    "title_ko": "더늘봄"
-  },
-  {
-   "id": "3046414",
-   "title": "The Yangpyeong DTR",
-   "category": "food",
-   "region": "gyeonggi",
-   "city": "Yangpyeong-gun",
-   "addr": "76 Yanggeun-ro Yangpyeong-eup, Yangpyeong-gun, Gyeonggi-do",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/00/3040200_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/00/3040200_image3_1.jpg",
-   "lat": 37.4970825386,
-   "lng": 127.4817133598,
-   "title_ko": "스타벅스 더양평DTR점"
   },
   {
    "id": "4038913",
@@ -20035,62 +20007,6 @@
    "title_ko": "소울"
   },
   {
-   "id": "3046404",
-   "title": "Starbucks Buckhansan",
-   "category": "food",
-   "region": "seoul",
-   "city": "Eunpyeong-gu",
-   "addr": "24-11 Daeseomun-gil, Eunpyeong-gu, Seoul",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/34/3039834_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/34/3039834_image3_1.jpg",
-   "lat": 37.655512789,
-   "lng": 126.9475685407,
-   "title_ko": "스타벅스 더북한산"
-  },
-  {
-   "id": "3046513",
-   "title": "Starbucks Byuldabang",
-   "category": "food",
-   "region": "seoul",
-   "city": "Jung-gu",
-   "addr": "100 Toegye-ro, Jung-gu, Seoul",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/33/3040133_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/33/3040133_image3_1.jpg",
-   "lat": 37.5602383912,
-   "lng": 126.9829402392,
-   "title_ko": "스타벅스 별다방"
-  },
-  {
-   "id": "3046494",
-   "title": "Starbucks Edae R",
-   "category": "food",
-   "region": "seoul",
-   "city": "Seodaemun-gu",
-   "addr": "34 Ewhayeodae-gil, Seodaemun-gu, Seoul",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/09/3039909_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/09/3039909_image3_1.jpg",
-   "lat": 37.5585045968,
-   "lng": 126.9459797676,
-   "title_ko": "스타벅스 이대R"
-  },
-  {
-   "id": "3046389",
-   "title": "Starbucks Gyeongdong Market",
-   "category": "food",
-   "region": "seoul",
-   "city": "Dongdaemun-gu",
-   "addr": "3 Gosanja-ro 36-gil, Dongdaemun-gu, Seoul",
-   "tel": "",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/73/3039673_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/73/3039673_image3_1.jpg",
-   "lat": 37.5789844381,
-   "lng": 127.0387485112,
-   "title_ko": "스타벅스 경동1960"
-  },
-  {
    "id": "3470168",
    "title": "Sulla-gil Yeah Café & Bibi",
    "category": "food",
@@ -20897,24 +20813,6 @@
    "title_ko": "왕가의 산책"
   },
   {
-   "id": "4070501",
-   "title": "Ssokssokdeul-i Festival",
-   "category": "festival",
-   "region": "gyeonggi",
-   "city": "Paju-si",
-   "addr": "16 Heyri-ro, Tanhyeon-myeon, Paju-si, Gyeonggi-do",
-   "tel": "+82-31-870-9110",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image3_1.jpg",
-   "lat": 37.7832839326,
-   "lng": 126.6946859929,
-   "title_ko": "국립극장 쏙쏙들이페스티벌",
-   "start": "20260314",
-   "end": "20261226",
-   "overview": "Ssokssokdeul-i Festival is a program organized by the National Theater of Korea’s Stage Arts Support Center, designed to make performing arts more accessible in everyday life. Held regularly throughout the year, it offers a variety of performances free of charge, creating greater opportunities for the public to engage with the arts in a relaxed and approachable setting.\n\nThe festival takes place at the “Ssok” Experience Theater within the Stage Arts Support Center and features dynamic stages that can be enjoyed by audiences of all ages. Tickets for the performances are distributed on a first-c",
-   "homepage": ""
-  },
-  {
    "id": "ko-4082595",
    "title": "팔색찬란",
    "category": "festival",
@@ -20982,9 +20880,7 @@
    "lng": 127.0630730098,
    "title_ko": "강남아이즈 미디어 윈터페스타",
    "start": "20261203",
-   "end": "20261227",
-   "overview": "The Gangnam Eyes Media Winter Festa is a winter festival held in the area around Samseong Station in Seoul. Centered on Samseong Station Plaza, the event features a diverse range of programs, including large-scale media art performances, cultural concerts, and citizen-participation events. The main highlights of the festival include a large-scale media art show performed 14 times a day and busking concerts covering various genres such as popera, R&B, K-pop, bands, and magic. A total of 12 busking concert sessions are scheduled throughout the festival, with a celebratory performance by ambassad",
-   "homepage": ""
+   "end": "20261227"
   },
   {
    "id": "1866962",
@@ -21000,9 +20896,7 @@
    "lng": 127.3525659127,
    "title_ko": "아침고요수목원 오색별빛정원전",
    "start": "20261204",
-   "end": "20270314",
-   "overview": "Held at the Garden of Morning Calm, the Lighting Festival was the first light festival in Korea to combine the natural surroundings with lights, covering 330 thousand square meters. Held from December to March, the environmental-friendly LED lights shine throughout the garden.",
-   "homepage": ""
+   "end": "20270314"
   },
   {
    "id": "1876890",
@@ -21018,9 +20912,7 @@
    "lng": 127.6573930025,
    "title_ko": "양평빙송어축제",
    "start": "20261205",
-   "end": "20270307",
-   "overview": "Yangpyeong Icefish Festival takes place in Soomy Village in winters. Residents are preparing for the festival to welcome all visitors including families, couples, groups and others. During the festival, visitors can eat warm fish cakes and roasted chestnuts. Aside from ice fishing, other traditional winter activities such as jjinbbang-making (steamed bun with red bean filling) are available, as well as ATV rides.",
-   "homepage": ""
+   "end": "20270307"
   },
   {
    "id": "3043397",
@@ -21036,9 +20928,7 @@
    "lng": 126.9767679222,
    "title_ko": "광화문 마켓",
    "start": "20261211",
-   "end": "20270110",
-   "overview": "Gwanghwamun Market takes place along with the Seoul Lantern Festival to support local small businesses and promote Seoul night tourism. The market features local store owners and businesses that exhibit and sell seasonal decor, handcrafted items, and winter snacks.",
-   "homepage": ""
+   "end": "20270110"
   },
   {
    "id": "4135897",
@@ -21054,9 +20944,7 @@
    "lng": 126.976902,
    "title_ko": "서울라이트 광화문",
    "start": "20261211",
-   "end": "20270110",
-   "overview": "Seoul Light Gwanghwamun is Seoul’s premier light festival, featuring a combination of media art with cultural and artistic content. The festival uses light to express the image of the past, present, future, and imagined time accumulated in Gwanghwamun Gate and Seoul sparkling and mingling on a single surface. A total of six works will be screened on the Gwanghwamun Gate Media Facade, in addition to light sculptures and photo zones installed in Gwanghwamun Square.",
-   "homepage": ""
+   "end": "20270110"
   },
   {
    "id": "1121607",
@@ -21072,9 +20960,7 @@
    "lng": 126.977633,
    "title_ko": "서울빛초롱축제",
    "start": "20261211",
-   "end": "20270131",
-   "overview": "The Seoul Lantern Festival is held every year and is one of the most anticipated festivals in Seoul. With various themed lanterns around Cheonggyecheon Stream, visitors can enjoy both traditional lanterns and modern LED lanterns. The festival provides much to see and do with the addition of Gwanghwamun Square Market.",
-   "homepage": ""
+   "end": "20270131"
   },
   {
    "id": "ko-4115260",
@@ -21108,9 +20994,7 @@
    "lng": 126.9335954317,
    "title_ko": "한강페스티벌",
    "start": "20261219",
-   "end": "20261227",
-   "overview": "The Hangang River Festival offers cozy comfort to weary hearts and warm encouragement at the end of the year. Visitors can enjoy traditional patterns at the various riverside rest areas and enjoy traditional winter activities like kite-flying and sledding. Celebrate the holiday season with a visit to the Christmas market, winter-themed photo spots, or a yacht or cruise experience on the river. The Hangang River Festival aims to help all visitors cast away their hardships and take with only joyful and happy memories into the new year.",
-   "homepage": ""
+   "end": "20261227"
   },
   {
    "id": "2758139",
@@ -21126,9 +21010,7 @@
    "lng": 126.982887725,
    "title_ko": "코리아그랜드세일",
    "start": "20261223",
-   "end": "20270213",
-   "overview": "The Korea Grand Sale is Korea’s premier tourism festival for international visitors, combining shopping, culture, and travel. Held during the winter tourism off-season, the event aims to promote travel to Korea by offering a wide range of benefits for international visitors across various sectors, including flights and transportation, shopping, accommodation, food and beverages, beauty and wellness, experiences, and travel services. The event also features special promotions and hands-on programs, along with visitor services and exclusive benefits available at the Myeongdong Welcome Center. Mo",
-   "homepage": ""
+   "end": "20270213"
   },
   {
    "id": "ko-2802702",
@@ -21198,9 +21080,7 @@
    "lng": 127.0592035846,
    "title_ko": "비건·할랄뷰티페어",
    "start": "20270512",
-   "end": "20270514",
-   "overview": "The Vegan & Halal Beauty Fair provides visitors an opportunity to explore beauty brands and products embodying diverse values ​​and standards, including vegan and halal, all in one place. In particular, it provides a special opportunity to encounter and experience new brands and products that are usually difficult to come by, as well as to discover changing beauty trends and the flow of new K-Beauty up close.",
-   "homepage": ""
+   "end": "20270514"
   }
  ]
 }
