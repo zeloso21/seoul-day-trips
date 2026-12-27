@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:47+09:00",
+ "updated": "2026-12-28T07:52+09:00",
  "places": [
   {
    "id": "1426597",
@@ -4787,8 +4787,8 @@
    "tel": "",
    "img": "https://tong.visitkorea.or.kr/cms/resource/23/3039023_image2_1.jpg",
    "thumb": "https://tong.visitkorea.or.kr/cms/resource/23/3039023_image3_1.jpg",
-   "lat": 37.708726933,
-   "lng": 126.6867408704,
+   "lat": 37.7085969432,
+   "lng": 126.6872199345,
    "title_ko": "지혜의 숲"
   },
   {
@@ -15311,10 +15311,10 @@
    "city": "Jongno-gu",
    "addr": "159 Cheonggyecheon-ro, Jongno-gu, Seoul",
    "tel": "",
-   "img": "",
-   "thumb": "",
-   "lat": 37.5692135663,
-   "lng": 126.9952086282,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/60/3569460_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/60/3569460_image3_1.jpg",
+   "lat": 37.5692829494,
+   "lng": 126.9952403514,
    "title_ko": "세운상가"
   },
   {
@@ -18924,8 +18924,8 @@
    "tel": "",
    "img": "",
    "thumb": "",
-   "lat": 37.5419533593,
-   "lng": 127.0562898708,
+   "lat": 37.5416374852,
+   "lng": 127.0566478693,
    "title_ko": "성수동 대림창고 갤러리"
   },
   {
@@ -20867,22 +20867,6 @@
    "homepage": ""
   },
   {
-   "id": "4274616",
-   "title": "Gangnam Eyes Media Winter FESTA",
-   "category": "festival",
-   "region": "seoul",
-   "city": "Gangnam-gu",
-   "addr": "B538 Teheran-ro, Gangnam-gu, Seoul",
-   "tel": "02-552-1281",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image3_1.jpg",
-   "lat": 37.5088619974,
-   "lng": 127.0630730098,
-   "title_ko": "강남아이즈 미디어 윈터페스타",
-   "start": "20261203",
-   "end": "20261227"
-  },
-  {
    "id": "1866962",
    "title": "Lighting Festival at The Garden of Morning Calm",
    "category": "festival",
@@ -20896,7 +20880,9 @@
    "lng": 127.3525659127,
    "title_ko": "아침고요수목원 오색별빛정원전",
    "start": "20261204",
-   "end": "20270314"
+   "end": "20270314",
+   "overview": "Held at the Garden of Morning Calm, the Lighting Festival was the first light festival in Korea to combine the natural surroundings with lights, covering 330 thousand square meters. Held from December to March, the environmental-friendly LED lights shine throughout the garden.",
+   "homepage": ""
   },
   {
    "id": "1876890",
@@ -20912,7 +20898,9 @@
    "lng": 127.6573930025,
    "title_ko": "양평빙송어축제",
    "start": "20261205",
-   "end": "20270307"
+   "end": "20270307",
+   "overview": "Yangpyeong Icefish Festival takes place in Soomy Village in winters. Residents are preparing for the festival to welcome all visitors including families, couples, groups and others. During the festival, visitors can eat warm fish cakes and roasted chestnuts. Aside from ice fishing, other traditional winter activities such as jjinbbang-making (steamed bun with red bean filling) are available, as well as ATV rides.",
+   "homepage": ""
   },
   {
    "id": "3043397",
@@ -20928,7 +20916,9 @@
    "lng": 126.9767679222,
    "title_ko": "광화문 마켓",
    "start": "20261211",
-   "end": "20270110"
+   "end": "20270110",
+   "overview": "Gwanghwamun Market takes place along with the Seoul Lantern Festival to support local small businesses and promote Seoul night tourism. The market features local store owners and businesses that exhibit and sell seasonal decor, handcrafted items, and winter snacks.",
+   "homepage": ""
   },
   {
    "id": "4135897",
@@ -20944,7 +20934,9 @@
    "lng": 126.976902,
    "title_ko": "서울라이트 광화문",
    "start": "20261211",
-   "end": "20270110"
+   "end": "20270110",
+   "overview": "Seoul Light Gwanghwamun is Seoul’s premier light festival, featuring a combination of media art with cultural and artistic content. The festival uses light to express the image of the past, present, future, and imagined time accumulated in Gwanghwamun Gate and Seoul sparkling and mingling on a single surface. A total of six works will be screened on the Gwanghwamun Gate Media Facade, in addition to light sculptures and photo zones installed in Gwanghwamun Square.",
+   "homepage": ""
   },
   {
    "id": "1121607",
@@ -20960,41 +20952,26 @@
    "lng": 126.977633,
    "title_ko": "서울빛초롱축제",
    "start": "20261211",
-   "end": "20270131"
+   "end": "20270131",
+   "overview": "The Seoul Lantern Festival is held every year and is one of the most anticipated festivals in Seoul. With various themed lanterns around Cheonggyecheon Stream, visitors can enjoy both traditional lanterns and modern LED lanterns. The festival provides much to see and do with the addition of Gwanghwamun Square Market.",
+   "homepage": ""
   },
   {
-   "id": "ko-4115260",
-   "title": "쿼드, 연극의 질문들：〈서안화차〉",
+   "id": "ko-4127713",
+   "title": "《2026 ARKO LEAP》",
    "category": "festival",
    "region": "seoul",
    "city": "Jongno-gu",
    "addr": "",
-   "tel": "1577-0369",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/61/4115261_image2_1.png",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/61/4115261_image3_1.png",
-   "lat": 37.5836990003,
-   "lng": 127.0037166586,
-   "start": "20261216",
-   "end": "20261227",
-   "homepage": "https://www.quad.or.kr/",
-   "source": "kor",
-   "ko": true
-  },
-  {
-   "id": "4076928",
-   "title": "Hangang River Festival",
-   "category": "festival",
-   "region": "seoul",
-   "city": "Yeongdeungpo-gu",
-   "addr": "8 Yeouido-dong, Yeongdeungpo-gu, Seoul Yeouido Hangang Park",
-   "tel": "+82-2-120",
-   "img": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image2_1.jpg",
-   "thumb": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image3_1.jpg",
-   "lat": 37.5263474738,
-   "lng": 126.9335954317,
-   "title_ko": "한강페스티벌",
-   "start": "20261219",
-   "end": "20261227"
+   "tel": "02-760-4850",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/92/4279092_image2_1.jpg",
+   "thumb": "https://tong.visitkorea.or.kr/cms/resource/92/4279092_image3_1.jpg",
+   "lat": 37.5805022888,
+   "lng": 127.0032561826,
+   "start": "20261218",
+   "end": "20270214",
+   "homepage": "https://www.arko.or.kr",
+   "source": "kor"
   },
   {
    "id": "2758139",
@@ -21010,7 +20987,9 @@
    "lng": 126.982887725,
    "title_ko": "코리아그랜드세일",
    "start": "20261223",
-   "end": "20270213"
+   "end": "20270213",
+   "overview": "The Korea Grand Sale is Korea’s premier tourism festival for international visitors, combining shopping, culture, and travel. Held during the winter tourism off-season, the event aims to promote travel to Korea by offering a wide range of benefits for international visitors across various sectors, including flights and transportation, shopping, accommodation, food and beverages, beauty and wellness, experiences, and travel services. The event also features special promotions and hands-on programs, along with visitor services and exclusive benefits available at the Myeongdong Welcome Center. Mo",
+   "homepage": ""
   },
   {
    "id": "ko-2802702",
@@ -21044,7 +21023,6 @@
    "lng": 127.1012457289,
    "start": "20270101",
    "end": "20270101",
-   "homepage": "",
    "source": "kor",
    "ko": true
   },
@@ -21080,7 +21058,9 @@
    "lng": 127.0592035846,
    "title_ko": "비건·할랄뷰티페어",
    "start": "20270512",
-   "end": "20270514"
+   "end": "20270514",
+   "overview": "The Vegan & Halal Beauty Fair provides visitors an opportunity to explore beauty brands and products embodying diverse values ​​and standards, including vegan and halal, all in one place. In particular, it provides a special opportunity to encounter and experience new brands and products that are usually difficult to come by, as well as to discover changing beauty trends and the flow of new K-Beauty up close.",
+   "homepage": ""
   }
  ]
 }
